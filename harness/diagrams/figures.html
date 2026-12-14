@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--ink:#16181d;--sub:#5b6170;--line:#d9dce3;--bg:#fbfaf7;--card:#fff;
+--blue:#2563eb;--teal:#0f8a7e;--amber:#c2700a;--rose:#d0254f;--violet:#6d3fd6;--slate:#475569;--green:#2f8a3c;
+--blue-l:#e8effd;--teal-l:#e3f4f2;--amber-l:#fcf1e1;--rose-l:#fbe7ec;--violet-l:#efe9fb;--slate-l:#eef1f5;--green-l:#e7f4e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);background:#ccc}
+.fig{width:1400px;background:var(--bg);padding:48px 56px 44px;margin:0 0 40px;position:relative}
+h1{font-size:40px;letter-spacing:-.5px;font-weight:750}
+h2{font-size:30px;font-weight:720;letter-spacing:-.3px}
+.kick{font-size:15px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.lede{font-size:18px;color:var(--sub);margin-top:8px;max-width:1100px;line-height:1.45}
+.row{display:flex;gap:18px;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;font-size:16px;line-height:1.4}
+.box b{display:block;font-size:18px;margin-bottom:4px}
+.box small{color:var(--sub);font-size:14.5px;display:block}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:99px;margin:3px 4px 0 0;background:var(--slate-l);color:var(--slate)}
+.blue{border-color:var(--blue);background:var(--blue-l)} .teal{border-color:var(--teal);background:var(--teal-l)}
+.amber{border-color:var(--amber);background:var(--amber-l)} .rose{border-color:var(--rose);background:var(--rose-l)}
+.violet{border-color:var(--violet);background:var(--violet-l)} .slate{border-color:var(--slate);background:var(--slate-l)}
+.green{border-color:var(--green);background:var(--green-l)}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:30px;font-weight:300;min-width:28px}
+.foot{margin-top:22px;font-size:13.5px;color:var(--sub)}
+.n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;font-weight:700;align-items:center;justify-content:center;margin-right:8px}
+.mono{font-family:Consolas,"Cascadia Code",monospace;font-size:14px}
+.lane{border-radius:16px;padding:18px;border:1.5px dashed var(--line)}
+</style></head><body>
+
+<!-- ============ COVER ============ -->
+<section class="fig" id="cover" style="height:588px;background:#12141a;color:#fff;overflow:hidden;padding:64px 70px">
+  <div style="position:absolute;right:-60px;top:-80px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,#c2700a55,transparent 65%)"></div>
+  <div style="position:absolute;right:260px;bottom:-220px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#6d3fd655,transparent 65%)"></div>
+  <div class="kick" style="color:#9aa4b8">AI engineering · 2026</div>
+  <h1 style="font-size:66px;line-height:1.05;max-width:950px;margin-top:10px">Stop writing agent loops.<br>Learn the harness.</h1>
+  <p style="font-size:22px;color:#c5cbd8;margin-top:22px;max-width:860px;line-height:1.45">What an agent harness is, why every platform now ships one, and how to choose: Strands harness, Claude Agent SDK, Deep Agents, Microsoft Agent Framework and AgentCore harness</p>
+  <div style="position:absolute;right:90px;top:150px;width:300px">
+    <div style="border:2px solid #ffffff40;border-radius:18px;padding:16px;text-align:center;font-size:15px;color:#c5cbd8">tools · memory · sessions</div>
+    <div style="border:2px solid #ffffff60;border-radius:16px;padding:14px;margin:-6px 18px 0;text-align:center;font-size:15px;color:#dfe3ea;background:#12141a">context · permissions · tracing</div>
+    <div style="border:2px solid #fff;border-radius:14px;padding:14px;margin:-6px 44px 0;text-align:center;font-size:18px;font-weight:700;background:#c2700a">the loop</div>
+    <div style="border-radius:12px;padding:12px;margin:-4px 76px 0;text-align:center;font-size:18px;font-weight:700;background:#fff;color:#12141a">model</div>
+  </div>
+</section>
+
+<!-- ============ ANATOMY ============ -->
+<section class="fig" id="anatomy">
+  <div class="kick">The idea</div><h2>Model + harness = agent</h2>
+  <p class="lede">The model decides. The harness does everything else: runs the loop, executes tools, manages the context window, remembers, asks permission, and records what happened.</p>
+  <div class="row" style="margin-top:26px;align-items:center;gap:26px">
+    <div style="flex:1.1;position:relative;height:470px">
+      <div style="position:absolute;inset:0;border-radius:50%;background:var(--slate-l);border:2px solid var(--slate)"></div>
+      <div style="position:absolute;inset:70px;border-radius:50%;background:var(--amber-l);border:2px solid var(--amber)"></div>
+      <div style="position:absolute;inset:150px;border-radius:50%;background:#fff;border:2.5px solid var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column"><b style="font-size:24px">Model</b><small style="color:var(--sub)">reasons, picks tools</small></div>
+      <div style="position:absolute;left:0;right:0;top:112px;text-align:center;font-weight:700;color:var(--amber);font-size:15px">THE LOOP<br>call → tool → observe → repeat</div>
+      <div style="position:absolute;left:0;right:0;top:22px;text-align:center;font-weight:700;color:var(--slate);font-size:16px">THE HARNESS</div>
+    </div>
+    <div class="col" style="flex:1.4;gap:9px">
+      <div class="box blue" style="padding:11px 16px"><b style="display:inline;font-size:16px">Tools</b> <small style="display:inline">files, shell, web, code execution, MCP servers, your functions</small></div>
+      <div class="box teal" style="padding:11px 16px"><b style="display:inline;font-size:16px">Context management</b> <small style="display:inline">compaction, offloading big tool results, prompt caching</small></div>
+      <div class="box violet" style="padding:11px 16px"><b style="display:inline;font-size:16px">Sessions &amp; memory</b> <small style="display:inline">resume a conversation; carry facts across conversations</small></div>
+      <div class="box amber" style="padding:11px 16px"><b style="display:inline;font-size:16px">Planning</b> <small style="display:inline">todo lists, plan-then-execute modes, subagents for side quests</small></div>
+      <div class="box rose" style="padding:11px 16px"><b style="display:inline;font-size:16px">Permissions &amp; hooks</b> <small style="display:inline">approve risky tools, run code before/after every tool call</small></div>
+      <div class="box green" style="padding:11px 16px"><b style="display:inline;font-size:16px">Observability</b> <small style="display:inline">OpenTelemetry spans for every model call and tool call</small></div>
+      <div class="box slate" style="padding:11px 16px"><b style="display:inline;font-size:16px">Skills</b> <small style="display:inline">packaged instructions + scripts the agent loads when relevant</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILD VS HARNESS ============ -->
+<section class="fig" id="buildvs">
+  <div class="kick">What you stop writing</div><h2>The hand-rolled loop vs the harness</h2>
+  <p class="lede">The first 40 lines of an agent are easy. The next 4,000 are the ones on the left.</p>
+  <div class="row" style="margin-top:26px;gap:26px">
+    <div class="lane" style="flex:1;border-color:var(--rose)"><div class="kick" style="color:var(--rose)">You write it yourself</div>
+      <div class="col" style="gap:8px">
+        <div class="box" style="padding:10px 14px">✔ the loop, stop reasons, max steps</div>
+        <div class="box" style="padding:10px 14px">✔ tool schema validation + helpful errors back to the model</div>
+        <div class="box" style="padding:10px 14px">✔ token budget, cost tracking, timeouts, retries</div>
+        <div class="box" style="padding:10px 14px">✔ trimming / summarising history before it overflows</div>
+        <div class="box" style="padding:10px 14px">✔ saving and resuming sessions</div>
+        <div class="box" style="padding:10px 14px">✔ approvals for risky tools</div>
+        <div class="box" style="padding:10px 14px">✔ tracing spans for every step</div>
+        <div class="box" style="padding:10px 14px">✔ detecting tool calls written as plain text</div>
+      </div></div>
+    <div class="lane" style="flex:1;border-color:var(--green)"><div class="kick" style="color:var(--green)">With a harness, you write</div>
+      <div class="col" style="gap:8px">
+        <div class="box green" style="padding:14px 16px"><b>Your tools</b><small>narrow, well-described, idempotent, least privilege</small></div>
+        <div class="box green" style="padding:14px 16px"><b>Your instructions &amp; skills</b><small>the job, the audience, the rules, the domain know-how</small></div>
+        <div class="box green" style="padding:14px 16px"><b>Your policies</b><small>which tools need approval; what is never allowed</small></div>
+        <div class="box green" style="padding:14px 16px"><b>Your evals</b><small>proof that the harness + your config does the job</small></div>
+        <p class="foot" style="margin-top:6px">…and you override defaults only where your evals say they hurt.</p>
+      </div></div>
+  </div>
+</section>
+
+<!-- ============ CONTEXT ENGINE ============ -->
+<section class="fig" id="context">
+  <div class="kick">The hard part harnesses solve</div><h2>Keeping a long task inside the context window</h2>
+  <p class="lede">A coding or research agent can make hundreds of tool calls. Without help the window fills, cost climbs with every turn, and the run crashes or forgets the goal.</p>
+  <div class="row" style="margin-top:26px;gap:18px">
+    <div class="box slate" style="flex:1"><b>1 · Cache</b><small>stable prefix (system prompt, tool schemas) reused at a discount every turn</small></div>
+    <div class="box teal" style="flex:1"><b>2 · Offload</b><small>bulky tool results moved out of the window; a short stub stays in</small></div>
+    <div class="box blue" style="flex:1"><b>3 · Retrieve on demand</b><small>the full result is kept in an archive and fetched back only if needed</small></div>
+    <div class="box violet" style="flex:1"><b>4 · Summarise</b><small>old turns compacted into a summary when a token threshold is hit</small></div>
+    <div class="box amber" style="flex:1"><b>5 · Isolate</b><small>subagents work in their own context and return only the answer</small></div>
+  </div>
+  <div class="box" style="margin-top:20px;padding:20px 22px">
+    <b>Context window over a 60-step task</b>
+    <div class="row" style="margin-top:14px;align-items:flex-end;gap:5px;height:190px" id="bars"></div>
+    <div class="row" style="margin-top:10px;gap:22px;font-size:14px;color:var(--sub)">
+      <span><span style="display:inline-block;width:14px;height:14px;background:#d0254f;border-radius:3px;vertical-align:-2px"></span> naive loop: grows every step until it overflows</span>
+      <span><span style="display:inline-block;width:14px;height:14px;background:#0f8a7e;border-radius:3px;vertical-align:-2px"></span> harness: offload + compaction keep it bounded</span>
+      <span style="margin-left:auto">illustrative</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LANDSCAPE ============ -->
+<section class="fig" id="landscape">
+  <div class="kick">The landscape · December 2026</div><h2>Five harnesses, one idea</h2>
+  <p class="lede">Different vendors, same shape: a working agent from a few lines (or a config file), with defaults you can override.</p>
+  <div class="row" style="margin-top:24px;gap:14px">
+    <div class="box amber" style="flex:1"><b>Strands harness</b><small>AWS, open source · <span class="mono">create_harness()</span></small><div style="margin-top:8px"><span class="tag">any model</span><span class="tag">sessions</span><span class="tag">long-term memory</span><span class="tag">context engine</span><span class="tag">subagent</span><span class="tag">skills</span></div></div>
+    <div class="box teal" style="flex:1"><b>AgentCore harness</b><small>AWS managed, GA June 2026 · config, not code</small><div style="margin-top:8px"><span class="tag">files + shell</span><span class="tag">memory</span><span class="tag">skills</span><span class="tag">gateway policy</span><span class="tag">identity</span><span class="tag">export to Strands code</span></div></div>
+    <div class="box rose" style="flex:1"><b>Claude Agent SDK</b><small>Anthropic · the harness behind Claude Code</small><div style="margin-top:8px"><span class="tag">Claude models</span><span class="tag">built-in tools</span><span class="tag">permission modes</span><span class="tag">hooks</span><span class="tag">subagents</span><span class="tag">MCP</span></div></div>
+    <div class="box blue" style="flex:1"><b>Deep Agents</b><small>LangChain, open source · <span class="mono">create_deep_agent()</span></small><div style="margin-top:8px"><span class="tag">any model</span><span class="tag">filesystem</span><span class="tag">subagents</span><span class="tag">summarisation</span><span class="tag">HITL</span><span class="tag">LangGraph inside</span></div></div>
+    <div class="box violet" style="flex:1"><b>Agent Framework harness</b><small>Microsoft, open source · <span class="mono">create_harness_agent()</span></small><div style="margin-top:8px"><span class="tag">.NET + Python</span><span class="tag">todos</span><span class="tag">plan/execute</span><span class="tag">file memory</span><span class="tag">tool approval</span><span class="tag">OTel</span></div></div>
+  </div>
+  <p class="foot">Feature lists from each vendor's docs, December 2026. Some features are opt-in or experimental; check the docs for your version.</p>
+</section>
+
+<!-- ============ CHOOSE ============ -->
+<section class="fig" id="choose">
+  <div class="kick">Decision guide</div><h2>Which harness, or none?</h2>
+  <p class="lede">Start from where the agent must run and what it must touch, not from benchmarks.</p>
+  <div class="col" style="margin-top:24px;gap:12px">
+    <div class="row" style="align-items:center"><div class="box" style="flex:1.3"><b>Is the task a fixed sequence of steps?</b></div><div class="arrow">→</div><div class="box slate" style="flex:1"><b>No harness.</b><small>A workflow or a LangGraph graph is cheaper, faster and easier to test.</small></div></div>
+    <div class="row" style="align-items:center"><div class="box" style="flex:1.3"><b>Must it run managed on AWS, with IAM, gateway policy and no servers to run?</b></div><div class="arrow">→</div><div class="box teal" style="flex:1"><b>AgentCore harness</b><small>configure it; export to Strands code when you outgrow config.</small></div></div>
+    <div class="row" style="align-items:center"><div class="box" style="flex:1.3"><b>Open source, any model, run anywhere, AWS-friendly?</b></div><div class="arrow">→</div><div class="box amber" style="flex:1"><b>Strands harness</b></div></div>
+    <div class="row" style="align-items:center"><div class="box" style="flex:1.3"><b>Already on LangGraph / LangSmith?</b></div><div class="arrow">→</div><div class="box blue" style="flex:1"><b>Deep Agents</b></div></div>
+    <div class="row" style="align-items:center"><div class="box" style="flex:1.3"><b>.NET shop, Azure, Entra, Microsoft 365?</b></div><div class="arrow">→</div><div class="box violet" style="flex:1"><b>Agent Framework harness</b><small>host on Foundry Hosted Agents.</small></div></div>
+    <div class="row" style="align-items:center"><div class="box" style="flex:1.3"><b>Coding / computer-work agent on Claude, wanting Claude Code's exact behaviour?</b></div><div class="arrow">→</div><div class="box rose" style="flex:1"><b>Claude Agent SDK</b></div></div>
+  </div>
+</section>
+
+<script>
+const el=document.getElementById('bars');
+for(let i=1;i<=60;i++){
+  const naive=Math.min(100, 4+i*1.9);
+  const h=Math.min(naive*0.9, 6+ (i%12)*3.3 + Math.min(i,12)*0.6);
+  const w=document.createElement('div');w.style.cssText='flex:1;position:relative;height:100%';
+  w.innerHTML=`<div style="position:absolute;bottom:0;left:0;width:48%;height:${naive}%;background:${naive>=100?'#7a0f27':'#d0254f'};border-radius:2px"></div><div style="position:absolute;bottom:0;right:0;width:48%;height:${h}%;background:#0f8a7e;border-radius:2px"></div>`;
+  el.appendChild(w);
+}
+const lim=document.createElement('div');lim.style.cssText='position:absolute';
+</script>
+</body></html>
