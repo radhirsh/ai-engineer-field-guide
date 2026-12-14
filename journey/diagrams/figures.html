@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--ink:#16181d;--sub:#5b6170;--line:#d9dce3;--bg:#fbfaf7;--card:#fff;
+--blue:#2563eb;--teal:#0f8a7e;--amber:#c2700a;--rose:#d0254f;--violet:#6d3fd6;--slate:#475569;--green:#2f8a3c;
+--blue-l:#e8effd;--teal-l:#e3f4f2;--amber-l:#fcf1e1;--rose-l:#fbe7ec;--violet-l:#efe9fb;--slate-l:#eef1f5;--green-l:#e7f4e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);background:#ccc}
+.fig{width:1400px;background:var(--bg);padding:48px 56px 44px;margin:0 0 40px;position:relative}
+h1{font-size:40px;letter-spacing:-.5px;font-weight:750}
+h2{font-size:30px;font-weight:720;letter-spacing:-.3px}
+.kick{font-size:15px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.lede{font-size:18px;color:var(--sub);margin-top:8px;max-width:1100px;line-height:1.45}
+.row{display:flex;gap:18px;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;font-size:16px;line-height:1.4}
+.box b{display:block;font-size:18px;margin-bottom:4px}
+.box small{color:var(--sub);font-size:14.5px;display:block}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:99px;margin:3px 4px 0 0;background:var(--slate-l);color:var(--slate)}
+.blue{border-color:var(--blue);background:var(--blue-l)} .teal{border-color:var(--teal);background:var(--teal-l)}
+.amber{border-color:var(--amber);background:var(--amber-l)} .rose{border-color:var(--rose);background:var(--rose-l)}
+.violet{border-color:var(--violet);background:var(--violet-l)} .slate{border-color:var(--slate);background:var(--slate-l)}
+.green{border-color:var(--green);background:var(--green-l)}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:30px;font-weight:300;min-width:28px}
+.foot{margin-top:22px;font-size:13.5px;color:var(--sub)}
+.n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;font-weight:700;align-items:center;justify-content:center;margin-right:8px}
+.mono{font-family:Consolas,"Cascadia Code",monospace;font-size:14px}
+.lane{border-radius:16px;padding:18px;border:1.5px dashed var(--line)}
+.yr{font-size:13px;font-weight:800;letter-spacing:1.5px;color:var(--sub)}
+.big{font-size:44px;font-weight:800;letter-spacing:-1px;line-height:1}
+.stat{flex:1;text-align:center;padding:18px 10px}
+.stat .big{display:block;margin-bottom:6px}
+.stat small{font-size:14.5px;color:var(--sub)}
+.quote{font-size:26px;font-weight:650;line-height:1.35;border-left:6px solid var(--ink);padding:8px 0 8px 22px;margin-top:22px}
+.dot{width:22px;height:22px;border-radius:50%;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--ink);background:var(--ink)}
+.stage{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.stage .box{width:100%;min-height:178px}
+.rail{position:absolute;left:56px;right:56px;height:4px;background:var(--line);border-radius:2px}
+ul.c{list-style:none;font-size:15.5px;line-height:1.5} ul.c li:before{content:"▸ ";color:var(--sub)}
+.pill{display:inline-block;padding:6px 12px;border-radius:99px;font-size:14px;font-weight:700;margin:4px 6px 0 0;border:1.5px solid var(--line);background:#fff}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="fig" id="cover" style="height:588px;background:linear-gradient(135deg,#0f172a 0%,#1e293b 55%,#0f3b3a 100%);color:#fff;padding:52px 64px">
+  <div class="kick" style="color:#9fb3c8">A career story · 2021 → 2026</div>
+  <h1 style="font-size:58px;line-height:1.08;max-width:1000px;margin-top:10px">From my first ML notebook to AI agents that <span style="color:#5eead4">prove their work</span></h1>
+  <div style="font-size:21px;color:#cbd5e1;margin-top:18px;max-width:980px;line-height:1.45">Machine learning → ChatGPT &amp; RAG → document intelligence → multi-agent platforms on Azure → defence AI → agentic QA with evidence</div>
+  <div class="row" style="margin-top:34px;gap:12px;flex-wrap:wrap">
+    <span class="pill" style="background:#0b2a2a;color:#5eead4;border-color:#115e59">21-agent LangGraph system</span>
+    <span class="pill" style="background:#1e1b4b;color:#c4b5fd;border-color:#4c1d95">70% less manual AP effort</span>
+    <span class="pill" style="background:#3b1d0b;color:#fdba74;border-color:#9a3412">92%+ extraction accuracy</span>
+    <span class="pill" style="background:#0c1f3f;color:#93c5fd;border-color:#1e40af">278 UAT cases · 94.2% pass</span>
+    <span class="pill" style="background:#1f2937;color:#e5e7eb;border-color:#4b5563">8 certifications</span>
+  </div>
+  <div style="position:absolute;left:64px;bottom:44px;font-size:22px;font-weight:700">Sridhar Sukumar <span style="font-weight:400;color:#9fb3c8">· Senior AI Automation Engineer</span></div>
+</section>
+
+<!-- 2 TIMELINE -->
+<section class="fig" id="timeline">
+  <div class="kick">The map</div>
+  <h2>Five years, seven stages: each one exposed the limit that pushed me to the next</h2>
+  <div class="row" style="margin-top:34px;gap:12px;position:relative">
+    <div class="rail" style="top:11px;left:60px;right:60px"></div>
+    <div class="stage"><div class="dot"></div><div class="yr">2021–22</div><div class="box slate"><b>Code &amp; data</b><small>Python, Django, MySQL. B.E. in 2022.</small><small style="margin-top:6px"><i>Limit: software follows rules, it doesn't learn.</i></small></div></div>
+    <div class="stage"><div class="dot" style="background:var(--blue)"></div><div class="yr">2021–24</div><div class="box blue"><b>Machine learning</b><small>Car price, fraud, oil &amp; gas forecasting. Intern → analyst.</small><small style="margin-top:6px"><i>Limit: models need clean tables.</i></small></div></div>
+    <div class="stage"><div class="dot" style="background:var(--violet)"></div><div class="yr">2024–25</div><div class="box violet"><b>Multimodal GenAI</b><small>GPT-4, Ollama, video, documents, UAV data.</small><small style="margin-top:6px"><i>Limit: fluent ≠ grounded.</i></small></div></div>
+    <div class="stage"><div class="dot" style="background:var(--teal)"></div><div class="yr">2024–25</div><div class="box teal"><b>RAG</b><small>Hybrid retrieval, chunking, rerank, Langfuse.</small><small style="margin-top:6px"><i>Limit: answers aren't actions.</i></small></div></div>
+    <div class="stage"><div class="dot" style="background:var(--amber)"></div><div class="yr">2025–26</div><div class="box amber"><b>Agentic AI</b><small>LangGraph supervisors, tools, HITL on Azure.</small><small style="margin-top:6px"><i>Limit: who checks the agent?</i></small></div></div>
+    <div class="stage"><div class="dot" style="background:var(--rose)"></div><div class="yr">2026</div><div class="box rose"><b>Independent validation</b><small>PASS · FAIL · BLOCKED · REVIEW.</small><small style="margin-top:6px"><i>Limit: checks need evidence.</i></small></div></div>
+    <div class="stage"><div class="dot" style="background:var(--green)"></div><div class="yr">2026 →</div><div class="box green"><b>Verifiable autonomy</b><small>Agents + robots + evidence chain.</small><small style="margin-top:6px"><i>Where I am now.</i></small></div></div>
+  </div>
+  <div class="foot">Stages 3–7 follow my roles: GenAI engineer (Aug 2024–Oct 2025) → AI engineer (Oct 2025–May 2026) → AI quality engineering (2026).</div>
+</section>
+
+<!-- 3 FOUNDATIONS -->
+<section class="fig" id="foundations">
+  <div class="kick">Chapter 1 · 2021–2024</div>
+  <h2>Before LLMs: reliable data, clear workflows, measured predictions</h2>
+  <div class="row" style="margin-top:26px">
+    <div class="box blue" style="flex:1"><b>🎓 Engineering degree</b>B.E., Mahendra Institute of Technology, CGPA 8.32 (2022)<br>Master's in Data &amp; Software Engineering, 83% (2023–24)</div>
+    <div class="box teal" style="flex:1"><b>🧮 First ML models</b>Car-price prediction, credit-card fraud analysis, oil-and-gas project-outcome forecasting<small style="margin-top:6px">EDA → features → train → validate against outcomes</small></div>
+    <div class="box amber" style="flex:1"><b>🏆 First win</b>Winner, IT Vedant Coding Competition with <i>Car Price Predictor Pro+</i><small style="margin-top:6px">Also: A+ rank, TechGig Open Coding Challenge · NCC A+</small></div>
+  </div>
+  <div class="row" style="margin-top:18px">
+    <div class="box violet" style="flex:2"><b>🧑‍💼 Data Analyst Intern → first real system (Sep 2023 – Aug 2024)</b>Built an Intern Management System for <b style="display:inline;font-size:16px">50+ interns</b> with Python, Django and MySQL: reporting, analytics dashboards and ML-based predictions. <b style="display:inline;font-size:16px">30% better operational efficiency.</b></div>
+    <div class="box slate" style="flex:1"><b>Lesson I still use</b>A model is one component. Its value depends on the data, the application around it, and how its results are read.</div>
+  </div>
+</section>
+
+<!-- 4 GENAI / RAG -->
+<section class="fig" id="rag">
+  <div class="kick">Chapter 2 · The ChatGPT moment</div>
+  <h2>ChatGPT made answers easy. RAG taught me to make them <i>grounded</i></h2>
+  <div class="row" style="margin-top:28px;align-items:center">
+    <div class="box slate" style="flex:1"><b>Ingest</b><small>PDFs, scans, Word, sheets + metadata: source, page, version</small></div><div class="arrow">→</div>
+    <div class="box slate" style="flex:1"><b>Chunk</b><small>per document type, not one size</small></div><div class="arrow">→</div>
+    <div class="box blue" style="flex:1"><b>Embed &amp; store</b><small>FAISS, Pinecone, Chroma, Milvus</small></div><div class="arrow">→</div>
+    <div class="box blue" style="flex:1"><b>Hybrid retrieve</b><small>semantic + keyword, then rerank</small></div><div class="arrow">→</div>
+    <div class="box violet" style="flex:1"><b>Generate</b><small>GPT-4o / Azure OpenAI / Ollama</small></div><div class="arrow">→</div>
+    <div class="box teal" style="flex:1"><b>Evaluate</b><small>Langfuse traces, RAGAS: retrieval and answer scored separately</small></div>
+  </div>
+  <div class="row" style="margin-top:22px">
+    <div class="box amber" style="flex:1"><b>Chatbots shipped</b>Airline, healthcare (prescription analysis, patient-history QA) and retail: domain RAG, session memory, multi-turn flows.</div>
+    <div class="box green" style="flex:1"><b>Learning path</b>ChatGPT for Business (OpenAI) · Chat apps with OpenAI &amp; LangChain · RAG for production with LangChain &amp; LlamaIndex · open models, LoRA/PEFT.</div>
+    <div class="box rose" style="flex:1"><b>The hard truth</b>A model can sound right without the right evidence. Retrieval quality has to be measured on its own.</div>
+  </div>
+</section>
+
+<!-- 5 GARUDA -->
+<section class="fig" id="garuda">
+  <div class="kick">Chapter 3 · Aug 2024 – Oct 2025 · Defence AI</div>
+  <h2>Garuda Yudhishthira: a 21-agent sovereign AI platform for the Indian Army</h2>
+  <div class="lede">I led its architecture and development. Only what is already public is described here.</div>
+  <div class="row" style="margin-top:24px;align-items:center">
+    <div class="col" style="flex:1">
+      <div class="box violet"><b>🎥 Video streams</b></div>
+      <div class="box violet"><b>📄 Classified documents</b></div>
+      <div class="box violet"><b>🛩️ UAV reconnaissance data</b></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="box blue" style="flex:1.6;padding:22px">
+      <b style="font-size:21px">LangGraph orchestration · 21 specialist agents</b>
+      <ul class="c" style="margin-top:8px">
+        <li>dynamic task decomposition, parallel execution</li>
+        <li>GPT-4 + on-premise Ollama</li>
+        <li>air-gapped RAG on Pinecone + Chroma, hybrid retrieval</li>
+        <li>deterministic fallback services for mission-critical steps</li>
+      </ul>
+    </div>
+    <div class="arrow">→</div>
+    <div class="col" style="flex:1">
+      <div class="box teal"><b>Analysis</b><small>battlefield picture</small></div>
+      <div class="box teal"><b>Intelligence synthesis</b></div>
+      <div class="box teal"><b>Decision support</b><small>for the people who decide</small></div>
+    </div>
+  </div>
+  <div class="quote">Air-gapped means no cloud fallback and no room for a confident wrong answer. Constraints like that turn LLM demos into engineering.</div>
+</section>
+
+<!-- 6 AP PLATFORM -->
+<section class="fig" id="ap">
+  <div class="kick">Chapter 4 · Oct 2025 – May 2026 · Document intelligence</div>
+  <h2>An agentic Accounts Payable platform I owned end to end</h2>
+  <div class="row" style="margin-top:26px;align-items:center">
+    <div class="box slate" style="flex:1"><b>📥 Outlook polling</b><small>every 5 min, classify &amp; route; ~10+ invoices per cycle</small></div><div class="arrow">→</div>
+    <div class="box blue" style="flex:1.1"><b>🔎 Extract</b><small>Azure Document Intelligence OCR → GPT-4o structured fields (tables, tax, line items)</small></div><div class="arrow">→</div>
+    <div class="box violet" style="flex:1.1"><b>🧠 Supervisor → child agents</b><small>LangGraph, reward-based routing, Celery + Redis</small></div><div class="arrow">→</div>
+    <div class="box amber" style="flex:1"><b>⚖️ Reconcile</b><small>2-way (Invoice↔PO) and 3-way (+GRN), tolerances, anomalies</small></div><div class="arrow">→</div>
+    <div class="box teal" style="flex:1"><b>🚦 Confidence gate</b><small>≥90% auto-approve · &lt;90% human review</small></div><div class="arrow">→</div>
+    <div class="box green" style="flex:.9"><b>🏦 ERP-ready</b><small>posting output + audit trail</small></div>
+  </div>
+  <div class="row" style="margin-top:22px">
+    <div class="box stat violet"><span class="big">70%</span><small>less manual processing effort</small></div>
+    <div class="box stat blue"><span class="big">92%+</span><small>extraction accuracy across images, tables, free text</small></div>
+    <div class="box stat amber"><span class="big">8+</span><small>modules: Command Center, extraction, reconciliation, procurement AI, email, ERP, benchmarking, AP Copilot</small></div>
+    <div class="box stat teal"><span class="big" style="font-size:30px;padding-top:8px">RBAC · multi-tenant</span><small>governance, credits, Langfuse + RAGAS observability</small></div>
+  </div>
+</section>
+
+<!-- 7 AIRLINE -->
+<section class="fig" id="airline">
+  <div class="kick">Chapter 4 · Same playbook, new domain</div>
+  <h2>Airline invoices: one supervisor, specialist child agents per service</h2>
+  <div class="row" style="margin-top:28px;justify-content:center">
+    <div class="box slate" style="flex:0 0 260px;text-align:center"><b>Email + Blob Storage</b><small>ingest &amp; classify</small></div>
+    <div class="arrow">→</div>
+    <div class="box violet" style="flex:0 0 340px;text-align:center"><b style="font-size:22px">Supervisor agent</b><small>category-aware routing, exception handling</small></div>
+    <div class="arrow">→</div>
+    <div class="box green" style="flex:0 0 260px;text-align:center"><b>ERP-ready output</b><small>normalised, validated fields</small></div>
+  </div>
+  <div class="row" style="margin-top:26px">
+    <div class="box blue stat"><b>🚌 Bus</b></div><div class="box blue stat"><b>🚗 Car</b></div><div class="box blue stat"><b>🏨 Hotel</b></div>
+    <div class="box blue stat"><b>🛡️ Insurance</b></div><div class="box blue stat"><b>🛂 Visa</b></div><div class="box blue stat"><b>📦 Misc</b></div><div class="box blue stat"><b>➕ more</b></div>
+  </div>
+  <div class="foot" style="font-size:16px">Each child agent owns its own field mapping and validation rules. Adding a category means adding an agent, not rewriting the pipeline.</div>
+</section>
+
+<!-- 8 TURNING POINT -->
+<section class="fig" id="turn">
+  <div class="kick">Chapter 5 · The turning point</div>
+  <h2 style="font-size:44px">“Who validates the AI agent?”</h2>
+  <div class="lede">An agent can call the right API with the wrong arguments, read an outdated document, or report success when the downstream step failed. So I built an independent validation layer.</div>
+  <div class="row" style="margin-top:24px">
+    <div class="box green stat"><span class="big" style="font-size:32px">PASS</span><small>every required check succeeded with evidence</small></div>
+    <div class="box rose stat"><span class="big" style="font-size:32px">FAIL</span><small>a required validation failed</small></div>
+    <div class="box amber stat"><span class="big" style="font-size:32px">BLOCKED</span><small>a prerequisite was missing: not a product defect</small></div>
+    <div class="box violet stat"><span class="big" style="font-size:32px">REVIEW</span><small>a human must judge; never invent certainty</small></div>
+  </div>
+  <div class="row" style="margin-top:20px">
+    <div class="box slate" style="flex:1.2"><b>The 31-vs-30 story</b>The validator found a 31-character source value mapped into a 30-character field. Real mismatch, but it was a deliberate agent test, not a production defect. <i>Detecting an inconsistency is not proving a defect.</i></div>
+    <div class="box blue" style="flex:1"><b>Rule I now design around</b>The component that produces the work is never the only authority on whether it is correct. AI explains, never overrides a deterministic failure.</div>
+  </div>
+</section>
+
+<!-- 9 QA SCOPE -->
+<section class="fig" id="qascope">
+  <div class="kick">Chapter 6 · 2026 · QA Scope Intelligence</div>
+  <h2>Eleven manual handoffs became one selection: “client + release”</h2>
+  <div class="row" style="margin-top:24px;gap:10px;align-items:center">
+    <div class="box blue" style="flex:1;text-align:center"><b>10</b>Impact discovery</div><div class="arrow">→</div>
+    <div class="box blue" style="flex:1;text-align:center"><b>20</b>Confirmation review</div><div class="arrow">→</div>
+    <div class="box violet" style="flex:1;text-align:center"><b>30</b>Test generation</div><div class="arrow">→</div>
+    <div class="box amber" style="flex:1;text-align:center"><b>40</b>Test approval 👤</div><div class="arrow">→</div>
+    <div class="box teal" style="flex:1;text-align:center"><b>50</b>Execution robots</div><div class="arrow">→</div>
+    <div class="box rose" style="flex:1;text-align:center"><b>60</b>QA verification</div><div class="arrow">→</div>
+    <div class="box slate" style="flex:1;text-align:center"><b>70</b>Evidence report</div><div class="arrow">→</div>
+    <div class="box green" style="flex:1;text-align:center"><b>80</b>Sign-off 👤</div>
+  </div>
+  <div class="row" style="margin-top:22px">
+    <div class="box slate" style="flex:1"><b>Agents as data</b>11 configurable specialist agents, 7 least-privilege tools; each stage snapshots the agent config it used (174 recorded).</div>
+    <div class="box slate" style="flex:1"><b>Robots that do real work</b>SQL (SSMS), web label generator and desktop robots, routed by object type; rollback with residue proof.</div>
+    <div class="box slate" style="flex:1"><b>Stack</b>LangGraph + Langfuse, open-weight qwen3.6-35b via a gateway, bounded retries, auto-resume of blocked work.</div>
+  </div>
+  <div class="row" style="margin-top:18px">
+    <div class="box green stat"><span class="big">262</span><small>PASS of 278 UAT cases (94.2%)</small></div>
+    <div class="box violet stat"><span class="big">14</span><small>REVIEW: kept for human judgement</small></div>
+    <div class="box rose stat"><span class="big">2</span><small>FAIL: both genuine defects in customer scripts</small></div>
+  </div>
+</section>
+
+<!-- 10 EVIDENCE -->
+<section class="fig" id="evidence">
+  <div class="kick">Chapter 6 · Proof, not vibes</div>
+  <h2>Every number answers one question: “Can someone else verify this without me?”</h2>
+  <div class="row" style="margin-top:26px;align-items:center">
+    <div class="box slate" style="flex:1"><b>Execute</b><small>SQL, browser, desktop</small></div><div class="arrow">→</div>
+    <div class="box blue" style="flex:1"><b>Capture</b><small>SQL output, screenshots, PDFs</small></div><div class="arrow">→</div>
+    <div class="box violet" style="flex:1"><b>Verify</b><small>no evidence, no PASS</small></div><div class="arrow">→</div>
+    <div class="box amber" style="flex:1"><b>Write back + read back</b><small>Zephyr</small></div><div class="arrow">→</div>
+    <div class="box green" style="flex:1"><b>Archive</b><small>SHA-256 checksums</small></div>
+  </div>
+  <div class="row" style="margin-top:22px">
+    <div class="box stat"><span class="big">386</span><small>unique re-runnable SQL queries</small></div>
+    <div class="box stat"><span class="big">301</span><small>page evidence dossier</small></div>
+    <div class="box stat"><span class="big">44/44</span><small>Zephyr entries matched on read-back</small></div>
+    <div class="box stat"><span class="big">161</span><small>files checksum-archived before decommission</small></div>
+    <div class="box stat"><span class="big">13,101</span><small>AI usage records traced</small></div>
+  </div>
+  <div class="row" style="margin-top:14px">
+    <div class="box stat"><span class="big">625</span><small>platform tests passing</small></div>
+    <div class="box stat"><span class="big">0</span><small>axe-core violations on 18 screens</small></div>
+    <div class="box stat"><span class="big">62/62</span><small>SQL Server regression cases</small></div>
+    <div class="box stat"><span class="big">27/29</span><small>translation cases verified</small></div>
+    <div class="box stat"><span class="big">169</span><small>clients in the catalogue</small></div>
+  </div>
+  <div class="foot">Each figure measures something different; none is a combined success rate. Customer names and environments are generalised.</div>
+</section>
+
+<!-- 11 DELIVERY -->
+<section class="fig" id="delivery">
+  <div class="kick">How I work with clients and teams</div>
+  <h2>PoC → demo → production: the loop that earns client trust</h2>
+  <div class="row" style="margin-top:28px;align-items:center">
+    <div class="box blue" style="flex:1"><b>1 · Understand the outcome</b><small>What does “done” mean for the business? Which documents and systems are the source of truth?</small></div><div class="arrow">→</div>
+    <div class="box violet" style="flex:1"><b>2 · Build a PoC fast</b><small>Smallest slice that runs on the client's real documents, with traces on from day one.</small></div><div class="arrow">→</div>
+    <div class="box amber" style="flex:1"><b>3 · Live client demo</b><small>Show the happy path and the failure path: what gets escalated, and why.</small></div><div class="arrow">→</div>
+    <div class="box teal" style="flex:1"><b>4 · Harden</b><small>RBAC, HITL gates, evals, retries, observability, multi-tenancy.</small></div><div class="arrow">→</div>
+    <div class="box green" style="flex:1"><b>5 · Measure &amp; improve</b><small>Feedback loops and scores, reported with what each number proves.</small></div>
+  </div>
+  <div class="row" style="margin-top:24px">
+    <div class="box slate" style="flex:1"><b>From engineer to technical owner</b>Led Garuda's architecture; owned the AP platform from system design to production; now designing how agentic QA is governed. Mentoring, reviews and architecture calls come with that.</div>
+    <div class="box slate" style="flex:1"><b>Product thinking</b>Command Center dashboards, AP Copilot, “one selection” UX, accessibility (0 axe violations): people should <i>want</i> to use the AI, not work around it.</div>
+    <div class="box slate" style="flex:1"><b>What clients actually value</b>Not the model name. Predictable results, honest REVIEW/BLOCKED states, and an audit trail they can show their own auditors.</div>
+  </div>
+</section>
+
+<!-- 12 LEARNING -->
+<section class="fig" id="learning">
+  <div class="kick">Never stop learning</div>
+  <h2>Certifications, workshops and the community that kept me current</h2>
+  <div class="row" style="margin-top:24px">
+    <div class="box blue" style="flex:1.1"><b>📜 Certifications</b>
+      <ul class="c"><li>Azure AI Apps and Agents Developer Associate · Microsoft</li><li>Claude Network Partner · Anthropic</li><li>LangChain &amp; Vector Databases in Production · Intel</li><li>Multi-Agent AI Systems · CrewAI</li><li>ChatGPT for Business · OpenAI</li><li>Build Chat Apps with OpenAI &amp; LangChain · 365 DataScience</li><li>RAG for Production with LangChain &amp; LlamaIndex · Intel / Activeloop</li><li>Data Software Engineering · IBM</li></ul></div>
+    <div class="box violet" style="flex:1"><b>🎤 Rooms I learned in</b>
+      <ul class="c"><li>Microsoft Global Fabric Day 2026: AI Foundry &amp; observability</li><li>Grafana &amp; Friends Hyderabad 2026: OpenTelemetry for agents</li><li>NVIDIA Nemotron 3 Super workshop, IIIT Hyderabad: MoE, vLLM, TensorRT-LLM</li><li>DevDay IIITH: multi-agent systems with LangGraph &amp; MCP</li><li>Google Cloud AI community sessions</li><li>Agentic Premier League: Election Intelligence Dashboard on Gemini / Vertex AI</li></ul></div>
+    <div class="box teal" style="flex:.8"><b>🧰 Toolbox today</b>
+      <div style="margin-top:6px"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">CrewAI</span><span class="tag">AutoGen</span><span class="tag">MCP</span><span class="tag">Azure OpenAI</span><span class="tag">Doc Intelligence</span><span class="tag">Azure Functions</span><span class="tag">AWS Strands</span><span class="tag">GCP / Vertex</span><span class="tag">Ollama</span><span class="tag">Hugging Face</span><span class="tag">LoRA / PEFT</span><span class="tag">Langfuse</span><span class="tag">RAGAS</span><span class="tag">Sentry</span><span class="tag">FastAPI</span><span class="tag">Django</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">MySQL</span><span class="tag">Git · CI/CD</span></div></div>
+  </div>
+</section>
+
+<!-- 13 SIDE QUESTS -->
+<section class="fig" id="sidequests">
+  <div class="kick">Nights and weekends</div>
+  <h2>Side quests: building in public, one challenge at a time</h2>
+  <div class="row" style="margin-top:26px">
+    <div class="box amber" style="flex:1"><b>🧾 ITR Desk</b>Indian income-tax agent on an open-weight model, every model and tool call traced in Sentry. <small style="margin-top:6px">DEV Sentry Agent Tracing Challenge</small></div>
+    <div class="box teal" style="flex:1"><b>🏔️ Calm Summit</b>A breathing game driven by live webcam vitals (SmartSpectra SDK), consent-first. <small style="margin-top:6px">DEV Presage Challenge</small></div>
+    <div class="box blue" style="flex:1"><b>🌊 FloodLine</b>A voice flood-risk hotline in English, Hindi and Tamil, backtested on 10 real Indian floods. <small style="margin-top:6px">Twilio Voice AI Hackathon</small></div>
+  </div>
+  <div class="row" style="margin-top:16px">
+    <div class="box violet" style="flex:1"><b>🏈 Practice Like You Play</b>NFL Big Data Bowl 2027: linking 10 Hz Combine drill tracking to in-game defensive-back speed. <small style="margin-top:6px">Kaggle, submitted</small></div>
+    <div class="box rose" style="flex:1"><b>🔍 Name That LLM</b>Which model wrote this text? Fine-tuning Qwen3-8B with LoRA on Kaggle T4s. <small style="margin-top:6px">Kaggle, in progress</small></div>
+    <div class="box green" style="flex:1"><b>✍️ Writing</b>The 2026 AI Engineer Field Guide and a practical guide to agent harnesses, both on DEV. <small style="margin-top:6px">Teaching is how I check I really understand</small></div>
+  </div>
+</section>
+
+<!-- 14 BLUEPRINT -->
+<section class="fig" id="blueprint">
+  <div class="kick">What five years taught me</div>
+  <h2>My ten-step blueprint for agentic systems people can trust</h2>
+  <div class="row" style="margin-top:24px;flex-wrap:wrap;gap:14px">
+    <div class="box blue" style="flex:0 0 calc(20% - 11.2px)"><span class="n">1</span><b style="display:inline">Start with the business outcome</b></div>
+    <div class="box blue" style="flex:0 0 calc(20% - 11.2px)"><span class="n">2</span><b style="display:inline">Identify authoritative evidence</b></div>
+    <div class="box violet" style="flex:0 0 calc(20% - 11.2px)"><span class="n">3</span><b style="display:inline">Separate deterministic and AI work</b></div>
+    <div class="box violet" style="flex:0 0 calc(20% - 11.2px)"><span class="n">4</span><b style="display:inline">Least-privilege tool access</b></div>
+    <div class="box amber" style="flex:0 0 calc(20% - 11.2px)"><span class="n">5</span><b style="display:inline">Make workflow state explicit</b></div>
+    <div class="box amber" style="flex:0 0 calc(20% - 11.2px)"><span class="n">6</span><b style="display:inline">Preserve execution evidence</b></div>
+    <div class="box teal" style="flex:0 0 calc(20% - 11.2px)"><span class="n">7</span><b style="display:inline">Validate independently</b></div>
+    <div class="box teal" style="flex:0 0 calc(20% - 11.2px)"><span class="n">8</span><b style="display:inline">Distinguish failure categories</b></div>
+    <div class="box rose" style="flex:0 0 calc(20% - 11.2px)"><span class="n">9</span><b style="display:inline">Make recovery safe</b></div>
+    <div class="box green" style="flex:0 0 calc(20% - 11.2px)"><span class="n">10</span><b style="display:inline">No evidence, no “done”</b></div>
+  </div>
+  <div class="quote">Can AI perform this task reliably, demonstrate that the result is correct, and explain what happened when it could not?</div>
+</section>
+</body></html>
