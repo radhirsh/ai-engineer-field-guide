@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--ink:#16181d;--sub:#5b6170;--line:#d9dce3;--bg:#fbfaf7;--card:#fff;
+--blue:#2563eb;--teal:#0f8a7e;--amber:#c2700a;--rose:#d0254f;--violet:#6d3fd6;--slate:#475569;--green:#2f8a3c;
+--blue-l:#e8effd;--teal-l:#e3f4f2;--amber-l:#fcf1e1;--rose-l:#fbe7ec;--violet-l:#efe9fb;--slate-l:#eef1f5;--green-l:#e7f4e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Inter,system-ui,sans-serif;color:var(--ink);background:#ccc}
+.fig{width:1400px;background:var(--bg);padding:48px 56px 44px;margin:0 0 40px;position:relative}
+h1{font-size:40px;letter-spacing:-.5px;font-weight:750}
+h2{font-size:30px;font-weight:720;letter-spacing:-.3px}
+.kick{font-size:15px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.lede{font-size:18px;color:var(--sub);margin-top:8px;max-width:1100px;line-height:1.45}
+.row{display:flex;gap:18px;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;font-size:16px;line-height:1.4}
+.box b{display:block;font-size:18px;margin-bottom:4px}
+.box small{color:var(--sub);font-size:14.5px;display:block}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:99px;margin:3px 4px 0 0;background:var(--slate-l);color:var(--slate)}
+.blue{border-color:var(--blue);background:var(--blue-l)} .teal{border-color:var(--teal);background:var(--teal-l)}
+.amber{border-color:var(--amber);background:var(--amber-l)} .rose{border-color:var(--rose);background:var(--rose-l)}
+.violet{border-color:var(--violet);background:var(--violet-l)} .slate{border-color:var(--slate);background:var(--slate-l)}
+.green{border-color:var(--green);background:var(--green-l)}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:30px;font-weight:300;min-width:28px}
+.foot{margin-top:22px;font-size:13.5px;color:var(--sub)}
+.n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;font-weight:700;align-items:center;justify-content:center;margin-right:8px}
+.mono{font-family:Consolas,"Cascadia Code",monospace;font-size:14px}
+.lane{border-radius:16px;padding:18px;border:1.5px dashed var(--line)}
+</style></head><body>
+
+<!-- ============ COVER ============ -->
+<section class="fig" id="cover" style="height:588px;background:#12141a;color:#fff;overflow:hidden;padding:64px 70px">
+  <div style="position:absolute;right:-80px;top:-60px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#2563eb55,transparent 65%)"></div>
+  <div style="position:absolute;right:220px;bottom:-200px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#0f8a7e55,transparent 65%)"></div>
+  <div class="kick" style="color:#9aa4b8">The 2026 AI Engineer field guide</div>
+  <h1 style="font-size:64px;line-height:1.05;max-width:900px;margin-top:10px">From first prompt to<br>production agents</h1>
+  <p style="font-size:22px;color:#c5cbd8;margin-top:22px;max-width:820px;line-height:1.45">RAG, agents, LangGraph, Strands, MCP &amp; A2A, AWS Bedrock AgentCore, Microsoft Foundry, LangSmith, Langfuse, evals, guardrails and a 90-day plan</p>
+  <div style="position:absolute;left:70px;bottom:56px;display:flex;gap:10px;flex-wrap:wrap;max-width:1200px">
+    <span class="tag" style="background:#2563eb;color:#fff">LangGraph</span><span class="tag" style="background:#c2700a;color:#fff">AWS Strands</span>
+    <span class="tag" style="background:#0f8a7e;color:#fff">Bedrock AgentCore</span><span class="tag" style="background:#6d3fd6;color:#fff">Microsoft Foundry</span>
+    <span class="tag" style="background:#d0254f;color:#fff">LangSmith</span><span class="tag" style="background:#2f8a3c;color:#fff">Langfuse</span>
+    <span class="tag" style="background:#475569;color:#fff">MCP · A2A</span><span class="tag" style="background:#475569;color:#fff">Evals</span><span class="tag" style="background:#475569;color:#fff">Guardrails</span>
+  </div>
+</section>
+
+<!-- ============ SKILL MAP ============ -->
+<section class="fig" id="skillmap">
+  <div class="kick">The map</div><h2>Seven layers of an AI engineer's skill stack</h2>
+  <p class="lede">Learn bottom-up, but build top-down: start every project from a user problem, then reach for the lowest layer that solves it.</p>
+  <div class="col" style="margin-top:26px;gap:10px">
+    <div class="row"><div class="box rose" style="flex:1"><b>7 · Production &amp; operations</b><small>cost and latency budgets · caching · model routing · versioned prompts · CI eval gates · incident playbooks</small></div></div>
+    <div class="row"><div class="box amber" style="flex:1"><b>6 · Safety &amp; governance</b><small>prompt-injection defence · least-privilege tools · policy engines (Cedar) · human approval · PII · OWASP LLM Top 10</small></div></div>
+    <div class="row"><div class="box green" style="flex:1"><b>5 · Observability &amp; evals</b><small>OpenTelemetry GenAI traces · LangSmith · Langfuse · datasets · LLM-as-judge · trajectory evals · online monitoring</small></div></div>
+    <div class="row"><div class="box violet" style="flex:1"><b>4 · Platforms</b><small>AWS Bedrock + AgentCore (Runtime, Memory, Gateway, Identity, Policy…) · Microsoft Foundry + Agent Service · self-hosted</small></div></div>
+    <div class="row"><div class="box blue" style="flex:1"><b>3 · Agents &amp; orchestration</b><small>tool calling · the agent loop · LangGraph state machines · Strands model-driven agents · multi-agent patterns · MCP &amp; A2A</small></div></div>
+    <div class="row"><div class="box teal" style="flex:1"><b>2 · Context: prompts &amp; retrieval</b><small>context engineering · structured outputs · RAG (hybrid search, reranking) · memory · long context vs retrieval</small></div></div>
+    <div class="row"><div class="box slate" style="flex:1"><b>1 · Foundations</b><small>tokens · context windows · sampling · reasoning models · embeddings · Python, async, HTTP, SQL · basic ML and statistics</small></div></div>
+  </div>
+</section>
+
+<!-- ============ LLM CALL ANATOMY ============ -->
+<section class="fig" id="anatomy">
+  <div class="kick">Layer 1</div><h2>Anatomy of one model call</h2>
+  <p class="lede">Every agent, RAG app and chatbot is a loop of this one call. Know what each part costs.</p>
+  <div class="row" style="margin-top:28px">
+    <div class="col" style="flex:1.25">
+      <div class="box slate"><b>System prompt</b><small>role, rules, output format · <i>cacheable</i></small></div>
+      <div class="box teal"><b>Tool definitions</b><small>name, description, JSON schema · <i>cacheable</i></small></div>
+      <div class="box blue"><b>Retrieved context / memory</b><small>documents, user profile, past turns</small></div>
+      <div class="box amber"><b>Conversation + new user message</b><small>the only part that changes every turn</small></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="col" style="flex:1;justify-content:center">
+      <div class="box" style="text-align:center;padding:28px 18px;border-width:2.5px;border-color:var(--ink)"><b style="font-size:24px">Model</b><small>temperature · max tokens · reasoning effort / thinking budget · stop reasons</small></div>
+      <div class="box" style="font-size:15px"><span class="mono">input tokens × price</span> + <span class="mono">output tokens × price</span><br><small>output tokens are 3–5× dearer and set most of the latency</small></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="col" style="flex:1.1">
+      <div class="box green"><b>Text</b><small>streamed token by token</small></div>
+      <div class="box violet"><b>Tool call</b><small>{"name": "get_booking", "input": {...}} → your code runs it, sends the result back</small></div>
+      <div class="box rose"><b>Structured output</b><small>JSON that matches your schema, validated before use</small></div>
+    </div>
+  </div>
+  <p class="foot">Put stable content first (system, tools) so prompt caching can reuse it; put volatile content last.</p>
+</section>
+
+<!-- ============ RAG ============ -->
+<section class="fig" id="rag">
+  <div class="kick">Layer 2</div><h2>A production RAG pipeline</h2>
+  <p class="lede">Most "the model hallucinated" bugs are retrieval bugs. Measure recall before you blame the model.</p>
+  <div class="lane" style="margin-top:24px"><div class="kick" style="margin-bottom:10px">Offline: indexing</div>
+    <div class="row">
+      <div class="box slate" style="flex:1"><b>Load</b><small>PDF, HTML, tickets, wikis · keep source + ACL metadata</small></div><div class="arrow">→</div>
+      <div class="box slate" style="flex:1"><b>Clean &amp; chunk</b><small>by structure (headings), 300–800 tokens, small overlap</small></div><div class="arrow">→</div>
+      <div class="box teal" style="flex:1"><b>Enrich</b><small>title, summary, contextual header per chunk</small></div><div class="arrow">→</div>
+      <div class="box teal" style="flex:1.2"><b>Index twice</b><small>dense vectors (embeddings) + sparse BM25 keywords</small></div>
+    </div></div>
+  <div class="lane" style="margin-top:16px"><div class="kick" style="margin-bottom:10px">Online: every question</div>
+    <div class="row">
+      <div class="box blue" style="flex:1"><b>Rewrite query</b><small>resolve "it", split multi-part questions</small></div><div class="arrow">→</div>
+      <div class="box blue" style="flex:1"><b>Hybrid search</b><small>vector + BM25, filter by user's ACL · top 30–50</small></div><div class="arrow">→</div>
+      <div class="box violet" style="flex:1"><b>Rerank</b><small>cross-encoder → keep top 5–8</small></div><div class="arrow">→</div>
+      <div class="box amber" style="flex:1"><b>Generate</b><small>answer only from context · cite chunk ids · say "I don't know"</small></div><div class="arrow">→</div>
+      <div class="box green" style="flex:1"><b>Check</b><small>citations exist · groundedness score · log trace</small></div>
+    </div></div>
+  <div class="row" style="margin-top:16px">
+    <div class="box" style="flex:1"><b>Measure retrieval</b><small>recall@k, MRR on a labelled question set</small></div>
+    <div class="box" style="flex:1"><b>Measure answers</b><small>faithfulness, answer relevance, citation accuracy</small></div>
+    <div class="box" style="flex:1"><b>When to go further</b><small>GraphRAG for multi-hop entity questions · agentic RAG when the agent must decide what to search</small></div>
+  </div>
+</section>
+
+<!-- ============ AGENT LOOP ============ -->
+<section class="fig" id="agentloop">
+  <div class="kick">Layer 3</div><h2>The agent loop, and the ladder before it</h2>
+  <p class="lede">An agent is a model calling tools in a loop until it decides it is done. Climb the ladder only as far as the task needs.</p>
+  <div class="row" style="margin-top:26px;gap:30px">
+    <div class="col" style="flex:1">
+      <div class="box slate"><span class="n">1</span><b style="display:inline">Single call</b><small>classify, extract, summarise</small></div>
+      <div class="box teal"><span class="n">2</span><b style="display:inline">Workflow</b><small>fixed steps you write: chain, route, parallelise</small></div>
+      <div class="box blue"><span class="n">3</span><b style="display:inline">Single agent</b><small>model picks the next tool; you set tools, budget, stop rules</small></div>
+      <div class="box violet"><span class="n">4</span><b style="display:inline">Multi-agent</b><small>specialists with their own context; supervisor, swarm or graph</small></div>
+      <p class="foot" style="margin-top:4px">Each rung adds flexibility and cost, latency and new failure modes.</p>
+    </div>
+    <div style="flex:1.35;position:relative;height:470px">
+      <svg width="100%" height="470" viewBox="0 0 700 470">
+        <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6170"/></marker></defs>
+        <g stroke="#5b6170" stroke-width="2.6" fill="none" marker-end="url(#ah)">
+        <path d="M455 70 Q 560 90 585 178"/>
+        <path d="M585 268 Q 560 380 455 405"/>
+        <path d="M245 405 Q 140 380 115 268"/>
+        <path d="M115 178 Q 140 90 245 70"/></g>
+      </svg>
+      <div class="box blue" style="position:absolute;left:250px;top:10px;width:200px;text-align:center"><b>Think</b><small>model reads goal + history</small></div>
+      <div class="box violet" style="position:absolute;right:0;top:190px;width:210px;text-align:center"><b>Act</b><small>calls a tool with JSON args</small></div>
+      <div class="box teal" style="position:absolute;left:250px;bottom:0;width:200px;text-align:center"><b>Observe</b><small>tool result enters context</small></div>
+      <div class="box amber" style="position:absolute;left:0;top:190px;width:210px;text-align:center"><b>Decide</b><small>done? ask a human? loop?</small></div>
+      <div style="position:absolute;left:270px;top:205px;width:160px;text-align:center;font-size:14px;color:var(--sub);line-height:1.35"><b style="color:var(--ink);font-size:16px;display:block">Guards</b>max steps · token budget · tool allow-list · timeouts</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LANGGRAPH ============ -->
+<section class="fig" id="langgraph">
+  <div class="kick">LangGraph</div><h2>The support agent as a state graph</h2>
+  <p class="lede">You draw the control flow; the model fills in the decisions. A checkpointer saves state after every step, so a run can pause for a human and resume days later.</p>
+  <div style="position:relative;height:590px;margin-top:20px">
+    <svg width="1288" height="460" style="position:absolute;left:0;top:0">
+      <defs><marker id="a2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6170"/></marker></defs>
+      <g stroke="#5b6170" stroke-width="2.4" fill="none" marker-end="url(#a2)">
+        <path d="M150 230 L230 230"/>
+        <path d="M430 230 C 500 230, 500 90, 560 90"/>
+        <path d="M430 230 L560 230"/>
+        <path d="M430 230 C 500 230, 500 370, 560 370"/>
+        <path d="M760 90 L1080 90"/>
+        <path d="M760 230 C 840 230, 1000 150, 1080 110"/>
+        <path d="M760 370 L860 370"/>
+        <path d="M1040 370 C 1100 370, 1140 250, 1150 125"/>
+      </g>
+    </svg>
+    <span class="tag" style="position:absolute;left:432px;top:128px;background:#fff;border:1px solid #d9dce3">intent = faq</span>
+    <span class="tag" style="position:absolute;left:436px;top:196px;background:#fff;border:1px solid #d9dce3">intent = booking</span>
+    <span class="tag" style="position:absolute;left:432px;top:300px;background:#fff;border:1px solid #d9dce3">intent = refund</span>
+    <span class="tag" style="position:absolute;left:1090px;top:240px;background:#fff;border:1px solid #d9dce3">approved / rejected</span>
+    <div class="box slate" style="position:absolute;left:0;top:200px;width:150px;text-align:center"><b>START</b><small>ticket arrives</small></div>
+    <div class="box blue" style="position:absolute;left:230px;top:185px;width:200px"><b>triage</b><small>structured output → intent, urgency</small></div>
+    <div class="box teal" style="position:absolute;left:560px;top:50px;width:200px"><b>faq_rag</b><small>retrieve + answer with citations</small></div>
+    <div class="box violet" style="position:absolute;left:560px;top:190px;width:200px"><b>booking_agent</b><small>ReAct loop with booking tools</small></div>
+    <div class="box amber" style="position:absolute;left:560px;top:330px;width:200px"><b>refund_check</b><small>policy rules, amount</small></div>
+    <div class="box rose" style="position:absolute;left:860px;top:325px;width:180px"><b>human_approval</b><small><span class="mono">interrupt()</span> → waits for <span class="mono">Command(resume=…)</span></small></div>
+    <div class="box green" style="position:absolute;left:1080px;top:55px;width:200px"><b>respond → END</b><small>draft reply, log, close</small></div>
+    <div class="box" style="position:absolute;left:0;bottom:0;width:1288px;font-size:14.5px"><b style="font-size:16px">State (TypedDict)</b><span class="mono">messages · intent · booking_id · refund_amount · approved · citations</span><small>each node returns a partial update; reducers (e.g. add_messages) merge it · thread_id keys the checkpoint</small></div>
+  </div>
+</section>
+
+<!-- ============ STRANDS ============ -->
+<section class="fig" id="strands">
+  <div class="kick">AWS Strands Agents</div><h2>Model-driven agents, four ways to combine them</h2>
+  <p class="lede">Strands puts the model in charge of the loop: you give it a prompt and tools, it plans. When one agent isn't enough, pick a pattern.</p>
+  <div class="row" style="margin-top:26px">
+    <div class="box amber" style="flex:1"><b>Agents as tools</b><small>an orchestrator agent calls specialist agents like functions. Clear ownership, easy to trace.</small>
+      <div style="margin-top:14px;text-align:center" class="mono">orchestrator<br>├─ research_agent()<br>├─ booking_agent()<br>└─ writer_agent()</div></div>
+    <div class="box blue" style="flex:1"><b>Swarm</b><small>peers hand off to each other with shared context until one finishes. Good for open-ended collaboration.</small>
+      <div style="margin-top:14px;text-align:center" class="mono">planner ⇄ coder<br>  ⇅      ⇅<br>reviewer ⇄ tester</div></div>
+    <div class="box teal" style="flex:1"><b>Graph</b><small>you define nodes and edges (with conditions); agents run at the nodes. Predictable paths.</small>
+      <div style="margin-top:14px;text-align:center" class="mono">intake → classify<br>  ├→ answer<br>  └→ escalate</div></div>
+    <div class="box violet" style="flex:1"><b>Workflow</b><small>a fixed task DAG with dependencies, run in parallel where possible. Repeatable pipelines.</small>
+      <div style="margin-top:14px;text-align:center" class="mono">extract ─┐<br>enrich ──┼→ report<br>score ───┘</div></div>
+  </div>
+  <div class="row" style="margin-top:18px">
+    <div class="box" style="flex:1"><b>Tools</b><small>Python functions with <span class="mono">@tool</span> · MCP servers · built-in community tools</small></div>
+    <div class="box" style="flex:1"><b>Models</b><small>Bedrock by default; also Anthropic, OpenAI, Ollama, LiteLLM and others</small></div>
+    <div class="box" style="flex:1"><b>Interop &amp; ops</b><small>A2A to talk to other agents · OpenTelemetry traces · Strands Evals · deploy on AgentCore Runtime</small></div>
+  </div>
+</section>
+
+<!-- ============ MCP vs A2A ============ -->
+<section class="fig" id="protocols">
+  <div class="kick">Protocols</div><h2>MCP connects agents to tools. A2A connects agents to agents.</h2>
+  <p class="lede">Both are open standards under the Linux Foundation. They are complementary, not competitors.</p>
+  <div class="row" style="margin-top:28px;gap:26px">
+    <div class="lane" style="flex:1;border-color:var(--blue)"><div class="kick" style="color:var(--blue)">Model Context Protocol</div>
+      <div class="row" style="align-items:center">
+        <div class="box blue" style="flex:1;text-align:center"><b>Your agent</b><small>MCP client</small></div><div class="arrow">⇄</div>
+        <div class="col" style="flex:1.2;gap:8px">
+          <div class="box" style="padding:10px 14px"><b style="font-size:16px">GitHub MCP server</b></div>
+          <div class="box" style="padding:10px 14px"><b style="font-size:16px">Postgres MCP server</b></div>
+          <div class="box" style="padding:10px 14px"><b style="font-size:16px">Your internal API</b></div></div>
+      </div>
+      <p style="margin-top:16px;font-size:15.5px;line-height:1.5">Exposes <b>tools</b>, <b>resources</b> and <b>prompts</b>. The 2026-07-28 revision made the core <b>stateless</b>: no initialize handshake, no session id, every request self-contained, so servers scale behind ordinary load balancers. Tasks moved to an extension; auth was hardened.</p>
+    </div>
+    <div class="lane" style="flex:1;border-color:var(--teal)"><div class="kick" style="color:var(--teal)">Agent2Agent (A2A)</div>
+      <div class="row" style="align-items:center">
+        <div class="box teal" style="flex:1;text-align:center"><b>Travel agent</b><small>Strands, AWS</small></div><div class="arrow">⇄</div>
+        <div class="box teal" style="flex:1;text-align:center"><b>Expense agent</b><small>Agent Framework, Azure</small></div>
+      </div>
+      <p style="margin-top:16px;font-size:15.5px;line-height:1.5">Each agent publishes an <b>Agent Card</b> (skills, endpoint, auth). Peers send <b>tasks</b> and get messages and <b>artifacts</b> back, with streaming for long jobs. Agents stay opaque: no shared memory or internal tools. v1.0 shipped in 2026; 150+ organisations support it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOUD ============ -->
+<section class="fig" id="cloud">
+  <div class="kick">Layer 4</div><h2>Where agents run: AWS and Azure, side by side</h2>
+  <p class="lede">Both clouds now sell the same idea: bring any framework, and let the platform handle runtime, memory, identity, tool gateways, policy and observability.</p>
+  <div class="row" style="margin-top:24px;gap:26px">
+    <div class="lane" style="flex:1;border-color:var(--amber)"><div class="kick" style="color:var(--amber)">AWS</div>
+      <div class="box amber"><b>Amazon Bedrock</b><small>managed models (Claude, Nova, Llama, Mistral…) · Knowledge Bases · Guardrails</small></div>
+      <div class="box" style="margin-top:10px"><b>Bedrock AgentCore</b>
+        <div><span class="tag">Runtime</span><span class="tag">Memory</span><span class="tag">Gateway</span><span class="tag">Identity</span><span class="tag">Policy · Cedar</span><span class="tag">Observability</span><span class="tag">Evaluations</span><span class="tag">Code Interpreter</span><span class="tag">Browser</span></div></div>
+      <div class="box" style="margin-top:10px"><b>Frameworks</b><small>Strands Agents (AWS's own), LangGraph, CrewAI, LlamaIndex, any container</small></div>
+    </div>
+    <div class="lane" style="flex:1;border-color:var(--violet)"><div class="kick" style="color:var(--violet)">Microsoft Azure</div>
+      <div class="box violet"><b>Microsoft Foundry</b><small>model catalog (OpenAI, Anthropic, Llama, Mistral, Phi…) · evaluations · content safety</small></div>
+      <div class="box" style="margin-top:10px"><b>Foundry Agent Service</b>
+        <div><span class="tag">Hosted agents</span><span class="tag">Threads &amp; memory</span><span class="tag">Tools &amp; MCP</span><span class="tag">A2A</span><span class="tag">Entra identity</span><span class="tag">Tracing</span><span class="tag">Azure AI Search</span></div></div>
+      <div class="box" style="margin-top:10px"><b>Frameworks</b><small>Microsoft Agent Framework 1.0 (unifies Semantic Kernel + AutoGen; .NET and Python), LangGraph, others</small></div>
+    </div>
+  </div>
+  <p class="foot">Service lists change often; check each provider's "what's new" page for current preview/GA status in your region.</p>
+</section>
+
+<!-- ============ TRACE ============ -->
+<section class="fig" id="trace">
+  <div class="kick">Layer 5</div><h2>What a good agent trace shows you</h2>
+  <p class="lede">One user request, every step, with tokens, cost and latency. LangSmith and Langfuse both render this view; OpenTelemetry carries it.</p>
+  <div class="box" style="margin-top:24px;padding:20px 22px">
+    <div class="row" style="font-size:13.5px;color:var(--sub);font-weight:700;border-bottom:1px solid var(--line);padding-bottom:8px">
+      <div style="width:420px">span</div><div style="flex:1">timeline (0 → 6.4 s)</div><div style="width:110px;text-align:right">tokens</div><div style="width:90px;text-align:right">cost</div></div>
+    <div id="spans"></div>
+  </div>
+  <div class="row" style="margin-top:16px">
+    <div class="box green" style="flex:1"><b>Attach to every trace</b><small>user/session id · prompt version · model · git sha · feedback score</small></div>
+    <div class="box rose" style="flex:1"><b>Red flags to alert on</b><small>step count spikes · repeated identical tool calls · cost per task · error rate per tool</small></div>
+    <div class="box blue" style="flex:1"><b>Turn traces into tests</b><small>one click: bad trace → dataset row → regression eval</small></div>
+  </div>
+</section>
+
+<!-- ============ EVAL FLYWHEEL ============ -->
+<section class="fig" id="evals">
+  <div class="kick">Layer 5</div><h2>The eval flywheel</h2>
+  <p class="lede">Teams that ship good AI products don't guess. They run the same loop every week.</p>
+  <div class="row" style="margin-top:24px;gap:22px;align-items:center">
+    <div class="col" style="flex:1">
+      <div class="box teal"><span class="n">1</span><b style="display:inline">Collect</b><small>real traces, user thumbs-down, support tickets, red-team prompts</small></div>
+      <div class="box blue"><span class="n">2</span><b style="display:inline">Curate a dataset</b><small>50–300 cases with expected outcomes; tag by scenario</small></div>
+      <div class="box violet"><span class="n">3</span><b style="display:inline">Score</b><small>code checks → LLM-as-judge (calibrated) → human review</small></div>
+    </div>
+    <div class="col" style="flex:1">
+      <div class="box amber"><span class="n">4</span><b style="display:inline">Change one thing</b><small>prompt, model, retrieval, tool description</small></div>
+      <div class="box rose"><span class="n">5</span><b style="display:inline">Gate in CI</b><small>block merges that drop the score or raise cost</small></div>
+      <div class="box green"><span class="n">6</span><b style="display:inline">Monitor online</b><small>sample production traces, run the same evaluators</small></div>
+    </div>
+    <div class="col" style="flex:1.05">
+      <div class="box"><b>What to score for agents</b><small><b style="display:inline;font-size:14.5px">Final answer:</b> correct, grounded, safe, on-tone<br><b style="display:inline;font-size:14.5px">Trajectory:</b> right tools, right order, no loops<br><b style="display:inline;font-size:14.5px">Efficiency:</b> steps, tokens, seconds, dollars<br><b style="display:inline;font-size:14.5px">Safety:</b> refused what it should, leaked nothing</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECURITY ============ -->
+<section class="fig" id="security">
+  <div class="kick">Layer 6</div><h2>Defence in depth for agents</h2>
+  <p class="lede">Assume the model can be talked into anything. Security comes from what the model is <i>able</i> to do, not from what it is <i>told</i> to do.</p>
+  <div class="row" style="margin-top:26px;align-items:center">
+    <div class="box rose" style="flex:1"><b>Untrusted input</b><small>user text · web pages · emails · PDFs · tool results (indirect injection)</small></div><div class="arrow">→</div>
+    <div class="col" style="flex:4;gap:8px">
+      <div class="box slate" style="padding:11px 16px"><b style="display:inline;font-size:16px">1 · Input filters</b> <small style="display:inline">prompt-shield / injection classifier, PII redaction, size limits</small></div>
+      <div class="box blue" style="padding:11px 16px"><b style="display:inline;font-size:16px">2 · Least-privilege tools</b> <small style="display:inline">narrow tools, scoped credentials per user, read-only by default</small></div>
+      <div class="box violet" style="padding:11px 16px"><b style="display:inline;font-size:16px">3 · Policy engine</b> <small style="display:inline">every tool call checked against rules (e.g. Cedar) before it runs</small></div>
+      <div class="box amber" style="padding:11px 16px"><b style="display:inline;font-size:16px">4 · Human approval</b> <small style="display:inline">money, deletes, external email: pause and ask</small></div>
+      <div class="box teal" style="padding:11px 16px"><b style="display:inline;font-size:16px">5 · Sandboxes</b> <small style="display:inline">code and browsers run isolated, no secrets, egress allow-lists</small></div>
+      <div class="box green" style="padding:11px 16px"><b style="display:inline;font-size:16px">6 · Output checks + audit</b> <small style="display:inline">grounding, data-leak filters, full trace retained</small></div>
+    </div><div class="arrow">→</div>
+    <div class="box green" style="flex:1"><b>Action</b><small>only what policy allows, logged and reversible where possible</small></div>
+  </div>
+</section>
+
+<!-- ============ 90 DAY PLAN ============ -->
+<section class="fig" id="plan">
+  <div class="kick">The plan</div><h2>90 days, six projects, one portfolio</h2>
+  <p class="lede">Each two-week block ends with something you can demo, a trace you can show, and an eval score you can defend.</p>
+  <div class="row" style="margin-top:26px;gap:12px">
+    <div class="box slate" style="flex:1"><b>Days 1–14</b><small><b style="display:inline;font-size:14.5px">Foundations.</b> Raw API calls, streaming, structured output, tool calling, token and cost math.</small><div class="tag" style="margin-top:10px">Build: CLI that extracts invoices to JSON</div></div>
+    <div class="box teal" style="flex:1"><b>Days 15–28</b><small><b style="display:inline;font-size:14.5px">RAG.</b> Chunking, hybrid search, reranking, recall@k, citations.</small><div class="tag" style="margin-top:10px">Build: docs Q&amp;A with an eval set</div></div>
+    <div class="box blue" style="flex:1"><b>Days 29–42</b><small><b style="display:inline;font-size:14.5px">LangGraph.</b> State, conditional edges, checkpoints, interrupts, streaming.</small><div class="tag" style="margin-top:10px">Build: support agent with human approval</div></div>
+    <div class="box amber" style="flex:1"><b>Days 43–56</b><small><b style="display:inline;font-size:14.5px">Strands + MCP.</b> Model-driven agents, MCP servers, multi-agent patterns, A2A.</small><div class="tag" style="margin-top:10px">Build: your own MCP server + agent</div></div>
+    <div class="box green" style="flex:1"><b>Days 57–70</b><small><b style="display:inline;font-size:14.5px">Observe &amp; evaluate.</b> LangSmith and Langfuse, datasets, judges, CI gates.</small><div class="tag" style="margin-top:10px">Build: eval pipeline in GitHub Actions</div></div>
+    <div class="box violet" style="flex:1"><b>Days 71–90</b><small><b style="display:inline;font-size:14.5px">Ship on a cloud.</b> AgentCore or Foundry: runtime, identity, policy, monitoring, cost.</small><div class="tag" style="margin-top:10px">Build: deploy + write it up</div></div>
+  </div>
+</section>
+
+<script>
+const spans=[
+ ["support_agent.run",0,0,6.4,"#16181d","3,940","$0.031"],
+ ["triage · llm (small model)",1,0.0,0.6,"#2563eb","612","$0.001"],
+ ["booking_agent",1,0.6,5.2,"#6d3fd6","",""],
+ ["llm · plan",2,0.6,1.7,"#2563eb","1,480","$0.011"],
+ ["tool · get_booking(BK-1042)",2,1.7,2.1,"#0f8a7e","",""],
+ ["tool · check_fare_rules",2,2.1,2.5,"#0f8a7e","",""],
+ ["llm · decide",2,2.5,3.4,"#2563eb","1,050","$0.008"],
+ ["tool · change_flight  ⚠ policy: needs approval",2,3.4,3.5,"#d0254f","",""],
+ ["interrupt · human_approval (resumed)",2,3.5,4.6,"#c2700a","",""],
+ ["llm · write reply",1,5.2,6.3,"#2563eb","798","$0.011"],
+];
+const el=document.getElementById('spans');
+for(const [n,d,s,e,c,t,$] of spans){
+ const r=document.createElement('div');r.className='row';r.style.cssText='align-items:center;padding:7px 0;border-bottom:1px solid #eef0f3;font-size:14.5px';
+ r.innerHTML=`<div style="width:420px;padding-left:${d*22}px" class="mono">${n}</div><div style="flex:1;position:relative;height:16px"><div style="position:absolute;left:${s/6.4*100}%;width:${Math.max(.8,(e-s)/6.4*100)}%;height:16px;border-radius:4px;background:${c}"></div></div><div style="width:110px;text-align:right" class="mono">${t}</div><div style="width:90px;text-align:right" class="mono">${$}</div>`;
+ el.appendChild(r);}
+</script>
+</body></html>
