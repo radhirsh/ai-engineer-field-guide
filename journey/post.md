@@ -1,20 +1,20 @@
-![From my first ML notebook to AI agents that prove their work](IMG/cover.png)
+![From my first ML notebook to AI agents that prove their work](IMG/cover2.png)
 
-> **TL;DR.** I started with Python, data and small machine-learning models in 2021. Five years later I build multi-agent AI systems for enterprises: document intelligence on Azure, a 21-agent platform for the Indian Army, an Accounts Payable platform that cut manual effort by 70%, and now agentic QA that has to *prove* its results. This is the whole story, with the numbers, the mistakes and the one question that changed how I build everything.
+> **TL;DR.** I started with data science and machine learning in 2021, met ChatGPT in 2022 and spent 2023 learning the NLP underneath it. Today, with **4+ years in AI**, I build multi-agent AI systems for enterprises: document intelligence on Azure, a 21-agent platform for the Indian Army, an Accounts Payable platform that cut manual effort by 70%, and now agentic QA that has to *prove* its results. This is the whole story, with the numbers, the mistakes and the one question that changed how I build everything.
 
-I'm **Sridhar Sukumar**, a Senior AI Automation Engineer from Hyderabad. People often ask me how to "get into AI engineering". My honest answer is that I never jumped into it. Each stage of my career broke in a specific way, and fixing that break pulled me into the next one.
+I'm **Sridhar Sukumar**, a Senior AI Automation Engineer from Hyderabad with **4+ years of experience in AI**: machine learning since 2021, LLMs since 2022, and production multi-agent systems since 2024. People often ask me how to "get into AI engineering". My honest answer is that I never jumped into it. Each stage of my career broke in a specific way, and fixing that break pulled me into the next one.
 
 Here is the map, and then the story behind each stop.
 
-![The map: seven stages from code and data to verifiable autonomy](IMG/timeline.png)
+![The map: seven stages from code and data to verifiable autonomy](IMG/timeline2.png)
 
 ---
 
-## Chapter 1: Code, data and my first models (2021–2024)
+## Chapter 1: Data science and my first ML models (2021 onward)
 
-My interest in AI did not start with large language models. It started with **software and data**: Python, Django, MySQL, and a lot of spreadsheets.
+My interest in AI did not start with large language models. It started in **2021 with data science**: Python, pandas, Django, MySQL, and a lot of spreadsheets.
 
-During my engineering degree (B.E., Mahendra Institute of Technology, 2022) I started building small machine-learning projects: car-price prediction, credit-card fraud analysis and other predictive models. They were not glamorous, but they taught me the habits I still rely on every day:
+During my engineering degree (B.E., Mahendra Institute of Technology, completed 2022) I started building small machine-learning projects: car-price prediction, credit-card fraud analysis and other predictive models. They were not glamorous, but they taught me the habits I still rely on every day:
 
 - **Clean the data first.** Most of the work is preprocessing, feature engineering and exploratory analysis.
 - **Measure against outcomes.** A model is only as good as its validation.
@@ -22,7 +22,7 @@ During my engineering degree (B.E., Mahendra Institute of Technology, 2022) I st
 
 One of those projects, *Car Price Predictor Pro+*, won the **IT Vedant Coding Competition**. I also earned an **A+ rank in the TechGig Open Coding Challenge** and hold an **NCC A+ rank** (discipline transfers).
 
-![Before LLMs: reliable data, clear workflows, measured predictions](IMG/foundations.png)
+![Before LLMs: reliable data, clear workflows, measured predictions](IMG/foundations2.png)
 
 I then did a **Master's in Data & Software Engineering** (83%) and joined Itvedant as a **Data Analyst Intern** (Sep 2023 – Aug 2024). My first "real" system was an **Intern Management System** for more than 50 interns: Django, MySQL, automated reporting, analytics dashboards and ML-based predictions. It improved operational efficiency by **30%**. I also built supervised models for oil-and-gas project-outcome forecasting.
 
@@ -32,13 +32,17 @@ I then did a **Master's in Data & Software Engineering** (83%) and joined Itveda
 
 ---
 
-## Chapter 2: The ChatGPT moment and learning RAG the hard way
+## Chapter 2: ChatGPT (2022), NLP under the hood (2023) and RAG the hard way
 
-Then ChatGPT arrived, and suddenly every business wanted "a chatbot on our documents". I went all in: OpenAI and Azure OpenAI APIs, LangChain, Hugging Face models, vector databases, and later fine-tuning with LoRA and PEFT. I took the **ChatGPT for Business** certification from OpenAI, **Build Chat Applications with OpenAI and LangChain**, and **RAG for Production with LangChain & LlamaIndex** (Intel / Activeloop).
+Then, at the end of **2022, ChatGPT arrived**. Like everyone, I was amazed: prompting, the OpenAI API, building little apps on top of it. But I kept asking *how* it actually worked.
+
+So **2023 was my NLP year**. I went under the hood: tokenization, word embeddings, language modelling as **next-word prediction**, and how transformers generate text one token at a time. Once I understood that an LLM is predicting the most likely next token, not looking facts up, a lot of its behaviour (including hallucinations) finally made sense.
+
+From there I went all in on building: OpenAI and Azure OpenAI APIs, LangChain, Hugging Face models, vector databases, and later fine-tuning with LoRA and PEFT. I took the **ChatGPT for Business** certification from OpenAI, **Build Chat Applications with OpenAI and LangChain**, and **RAG for Production with LangChain & LlamaIndex** (Intel / Activeloop).
 
 At Acuvate I shipped **enterprise chatbots for airline, healthcare and retail** clients: prescription analysis and patient-history Q&A in healthcare, domain RAG pipelines, session memory and multi-turn conversations.
 
-![ChatGPT made answers easy. RAG taught me to make them grounded](IMG/rag.png)
+![ChatGPT made answers easy. RAG taught me to make them grounded](IMG/rag2.png)
 
 The demo version of RAG takes an afternoon. The production version is a chain of engineering decisions:
 

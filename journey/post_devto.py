@@ -35,7 +35,7 @@ def main():
     body = (ROOT / "journey" / "post.md").read_text(encoding="utf-8").replace("](IMG/", "](" + RAW + "images/")
     body = body.split("\n", 1)[1].lstrip()   # the cover image is the article's main_image, not repeated in the body
     article = {"title": TITLE, "body_markdown": body,
-               "tags": TAGS, "main_image": RAW + "images/cover.png",
+               "tags": TAGS, "main_image": RAW + "images/cover2.png",
                "description": "How I went from Python and ML projects in 2021 to multi-agent platforms on Azure, a 21-agent system for the Indian Army, and agentic QA that proves its results: the full story with numbers, failures and lessons."}
     if args.publish:
         article["published"] = True
