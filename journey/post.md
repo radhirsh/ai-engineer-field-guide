@@ -12,6 +12,8 @@ Here is the map, and then the story behind each stop.
 
 ## Chapter 1: Data science and my first ML models (2021 onward)
 
+![2021: data science and my first ML models, late nights with notebooks](IMG/scene-2021.png)
+
 My interest in AI did not start with large language models. It started in **2021 with data science**: Python, pandas, Django, MySQL, and a lot of spreadsheets.
 
 During my engineering degree (B.E., Mahendra Institute of Technology, completed 2022) I started building small machine-learning projects: car-price prediction, credit-card fraud analysis and other predictive models. They were not glamorous, but they taught me the habits I still rely on every day:
@@ -34,9 +36,13 @@ I then did a **Master's in Data & Software Engineering** (83%) and joined Itveda
 
 ## Chapter 2: ChatGPT (2022), NLP under the hood (2023) and RAG the hard way
 
+![2022: the ChatGPT moment](IMG/scene-2022.png)
+
 Then, at the end of **2022, ChatGPT arrived**. Like everyone, I was amazed: prompting, the OpenAI API, building little apps on top of it. But I kept asking *how* it actually worked.
 
 So **2023 was my NLP year**. I went under the hood: tokenization, word embeddings, language modelling as **next-word prediction**, and how transformers generate text one token at a time. Once I understood that an LLM is predicting the most likely next token, not looking facts up, a lot of its behaviour (including hallucinations) finally made sense.
+
+![2023: learning NLP under the hood, next-word prediction](IMG/scene-2023.png)
 
 From there I went all in on building: OpenAI and Azure OpenAI APIs, LangChain, Hugging Face models, vector databases, and later fine-tuning with LoRA and PEFT. I took the **ChatGPT for Business** certification from OpenAI, **Build Chat Applications with OpenAI and LangChain**, and **RAG for Production with LangChain & LlamaIndex** (Intel / Activeloop).
 
@@ -59,6 +65,8 @@ The demo version of RAG takes an afternoon. The production version is a chain of
 
 ## Chapter 3: Garuda Yudhishthira, multimodal AI for the Indian Army (2024–2025)
 
+![2024–25: defence AI, a 21-agent air-gapped system](IMG/scene-army.png)
+
 The project that changed my scale was **Garuda Yudhishthira**, a sovereign agentic AI platform for the **Indian Army**, where I **led the architecture and development**. I'm describing only what is already public on my résumé; everything operational stays where it belongs.
 
 ![Garuda Yudhishthira: a 21-agent sovereign AI platform](IMG/garuda.png)
@@ -73,6 +81,8 @@ Instead of clean datasets, this system had to pull the right context out of many
 ---
 
 ## Chapter 4: Document intelligence and an agentic AP platform on Azure (2025–2026)
+
+![2025–26: agentic Accounts Payable on Azure](IMG/scene-azure.png)
 
 At Bradsol I moved from "AI features" to **owning a platform end to end**: an agentic **Accounts Payable and procurement automation** system, from architecture to production deployment.
 
@@ -101,6 +111,8 @@ The same playbook carried over to **airline invoice automation**: a supervisor a
 
 ## How I work with clients: PoCs, demos and trust
 
+![PoC → client demo → production](IMG/scene-demo.png)
+
 Across these roles my job grew from "write the code" to **technical owner**: architecture decisions, proofs of concept, client demos, and the hardening that turns a demo into a platform. This is the loop I follow:
 
 ![PoC → demo → production: the loop that earns client trust](IMG/delivery.png)
@@ -125,6 +137,8 @@ So the question became:
 ## *Who validates the AI agent?*
 
 ![Who validates the AI agent? Four outcome states](IMG/turn.png)
+
+![2026: who validates the agent?](IMG/scene-validate.png)
 
 I built an **Agentic QA Validation Platform**: an independent layer that checks artifacts produced by AI agents and developers (SQL scripts, rule migrations, document mappings, pull requests) against the actual requirements in Jira. It classifies the work, runs only the relevant **deterministic validators**, adds an **AI review that explains but never overrides** a deterministic failure, and releases results only through an **evidence gate**.
 
@@ -172,6 +186,8 @@ I also built a **Regression AI Command Center** (Django, React, CrewAI) that kee
 
 ## Never stop learning: certifications and community
 
+![Hyderabad: never stop learning](IMG/scene-learning.png)
+
 I learn in public and in rooms full of people smarter than me.
 
 ![Certifications, workshops and community](IMG/learning.png)
@@ -183,6 +199,8 @@ I learn in public and in rooms full of people smarter than me.
 ---
 
 ## Side quests: building in public
+
+![Nights and weekends: building in public](IMG/scene-sidequests.png)
 
 Evenings and weekends are for shipping small, real things across clouds and tools I don't use at work: AWS Strands and AgentCore, Sentry, Twilio, Hugging Face, Kaggle GPUs.
 
@@ -230,4 +248,4 @@ The question I keep working on:
 
 Thanks for reading my story. If any chapter matches where you are right now, tell me in the comments: I'm happy to share what helped me at that stage. 🙌
 
-*Customer names and internal environments in this post are generalised; every number is a reported measurement from the work described.*
+*Customer names and internal environments in this post are generalised; every number is a reported measurement from the work described. The anime-style illustrations are hand-drawn SVG of me, made for this post.*

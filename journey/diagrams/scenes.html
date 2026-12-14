@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#888;font-family:"Segoe UI",system-ui,sans-serif}
+section.fig{width:1400px;height:700px;margin:0 0 30px;position:relative;overflow:hidden}
+section.fig>svg{position:absolute;inset:0;width:1400px;height:700px}
+text{font-family:"Segoe UI",system-ui,sans-serif}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute">
+<defs>
+  <!-- ===== Character: medium chocolate-brown skin, classic black quiff, clean-shaven ===== -->
+  <g id="body">
+    <path d="M30,420 Q36,300 112,274 L150,292 L188,274 Q264,300 270,420 Z" fill="currentColor"/>
+    <path d="M30,420 Q36,300 112,274 L120,280 Q64,306 58,420 Z" fill="#000" opacity=".12"/>
+    <path d="M124,228 L124,282 Q150,300 176,282 L176,228 Z" fill="#6c4127"/>
+    <path d="M112,272 L150,310 L130,324 L102,284 Z" fill="#f8fafc"/>
+    <path d="M188,272 L150,310 L170,324 L198,284 Z" fill="#f8fafc"/>
+  </g>
+  <g id="headbase">
+    <ellipse cx="91" cy="160" rx="13" ry="19" fill="#83533a"/>
+    <ellipse cx="209" cy="160" rx="13" ry="19" fill="#83533a"/>
+    <path d="M92,118 Q92,60 150,56 Q208,60 208,118 L206,168 Q200,214 150,240 Q100,214 94,168 Z" fill="#8b5a3c"/>
+    <path d="M150,240 Q100,214 94,168 L94,150 Q104,205 150,226 Z" fill="#000" opacity=".08"/>
+    <ellipse cx="114" cy="188" rx="12" ry="6" fill="#c0614a" opacity=".35"/>
+    <ellipse cx="186" cy="188" rx="12" ry="6" fill="#c0614a" opacity=".35"/>
+    <!-- hair: sides + top -->
+    <path d="M86,152 Q78,72 150,50 Q222,72 214,152 L206,112 Q190,97 150,99 Q110,97 94,112 Z" fill="#15151c"/>
+    <!-- classic quiff: volume swept up and back from the forehead -->
+    <path d="M98,110 Q88,50 128,28 Q162,6 202,18 Q230,28 224,56 Q210,40 188,42 Q206,58 196,88 Q180,68 156,72 Q126,76 112,108 Z" fill="#1e1e28"/>
+    <path d="M122,42 Q160,16 206,26" stroke="#4a4a5e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M140,60 Q168,46 194,52" stroke="#3a3a4c" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- brows -->
+    <path d="M108,128 Q124,117 141,125" stroke="#15151c" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+    <path d="M159,125 Q176,117 192,128" stroke="#15151c" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+    <!-- eyes -->
+    <ellipse cx="126" cy="151" rx="15" ry="14" fill="#fff"/>
+    <circle cx="127" cy="153" r="10.5" fill="#3b2416"/><circle cx="127" cy="154" r="5" fill="#0f0905"/>
+    <circle cx="131" cy="148" r="3.6" fill="#fff"/><circle cx="123" cy="158" r="1.8" fill="#fff" opacity=".8"/>
+    <path d="M109,146 Q126,131 143,144" stroke="#15151c" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="174" cy="151" rx="15" ry="14" fill="#fff"/>
+    <circle cx="173" cy="153" r="10.5" fill="#3b2416"/><circle cx="173" cy="154" r="5" fill="#0f0905"/>
+    <circle cx="177" cy="148" r="3.6" fill="#fff"/><circle cx="169" cy="158" r="1.8" fill="#fff" opacity=".8"/>
+    <path d="M157,144 Q174,131 191,146" stroke="#15151c" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- nose -->
+    <path d="M151,162 Q145,181 153,185" stroke="#5e3822" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <symbol id="smile" viewBox="0 0 300 420"><use href="#body"/><use href="#headbase"/>
+    <path d="M131,202 Q150,218 169,202" stroke="#4a2418" stroke-width="4.5" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="grin" viewBox="0 0 300 420"><use href="#body"/><use href="#headbase"/>
+    <path d="M130,200 Q150,224 170,200 Z" fill="#4a2418"/><path d="M135,202 L165,202 L162,207 L138,207 Z" fill="#fff"/></symbol>
+  <symbol id="wow" viewBox="0 0 300 420"><use href="#body"/><use href="#headbase"/>
+    <ellipse cx="150" cy="206" rx="10" ry="12" fill="#4a2418"/><ellipse cx="150" cy="211" rx="6" ry="4" fill="#c0614a"/></symbol>
+  <symbol id="focus" viewBox="0 0 300 420"><use href="#body"/><use href="#headbase"/>
+    <path d="M136,205 L164,205" stroke="#4a2418" stroke-width="4.5" stroke-linecap="round"/></symbol>
+  <!-- arms anchored at the shoulders, same coordinate system as the character -->
+  <symbol id="armR" viewBox="0 0 300 420" overflow="visible"><path d="M226,312 L314,236" stroke="currentColor" stroke-width="48" stroke-linecap="round"/><path d="M212,300 L292,232" stroke="#000" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="324" cy="226" r="26" fill="#8b5a3c"/><rect x="330" y="186" width="13" height="36" rx="6.5" fill="#8b5a3c" transform="rotate(35 336 204)"/></symbol>
+  <symbol id="armL" viewBox="0 0 300 420" overflow="visible"><path d="M74,312 L-14,236" stroke="currentColor" stroke-width="48" stroke-linecap="round"/><path d="M88,300 L8,232" stroke="#000" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="-24" cy="226" r="26" fill="#8b5a3c"/><rect x="-43" y="186" width="13" height="36" rx="6.5" fill="#8b5a3c" transform="rotate(-35 -36 204)"/></symbol>
+  <symbol id="lanyard" viewBox="0 0 80 140"><path d="M10,0 L40,80 L70,0" stroke="#2563eb" stroke-width="7" fill="none"/>
+    <rect x="18" y="78" width="44" height="58" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="26" y="88" width="28" height="22" rx="3" fill="#93c5fd"/><rect x="26" y="116" width="28" height="5" rx="2" fill="#94a3b8"/><rect x="26" y="125" width="18" height="5" rx="2" fill="#94a3b8"/></symbol>
+  <symbol id="laptopback" viewBox="0 0 300 120"><path d="M20,0 L280,0 L292,108 L8,108 Z" fill="#cbd5e1"/><path d="M20,0 L280,0 L284,30 L16,30 Z" fill="#fff" opacity=".35"/><circle cx="150" cy="54" r="14" fill="#94a3b8"/><rect x="0" y="106" width="300" height="12" rx="5" fill="#94a3b8"/></symbol>
+  <symbol id="soldier" viewBox="0 0 200 260"><path d="M10,260 Q16,170 100,150 Q184,170 190,260 Z" fill="#4b5d32"/><path d="M60,165 L70,260 M140,165 L130,260" stroke="#3b4a27" stroke-width="5"/><rect x="74" y="120" width="52" height="40" fill="#4a2f1f"/><ellipse cx="100" cy="92" rx="46" ry="52" fill="#16110d"/><ellipse cx="54" cy="98" rx="8" ry="14" fill="#5a3a26"/><ellipse cx="146" cy="98" rx="8" ry="14" fill="#5a3a26"/><path d="M50,78 Q52,34 104,30 Q150,30 156,70 L150,60 Q120,48 54,82 Z" fill="#5b2a2a"/><path d="M54,82 Q100,52 156,70 L156,80 Q100,64 54,92 Z" fill="#3a1b1b"/></symbol>
+  <symbol id="robot" viewBox="0 0 120 150"><line x1="60" y1="2" x2="60" y2="22" stroke="#64748b" stroke-width="4"/><circle cx="60" cy="6" r="7" fill="#f59e0b"/><rect x="14" y="22" width="92" height="70" rx="22" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/><rect x="26" y="38" width="68" height="36" rx="14" fill="#0f172a"/><circle cx="46" cy="56" r="7" fill="#5eead4"/><circle cx="74" cy="56" r="7" fill="#5eead4"/><rect x="28" y="96" width="64" height="48" rx="14" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/></symbol>
+  <symbol id="doc" viewBox="0 0 60 76"><path d="M0,0 L44,0 L60,16 L60,76 L0,76 Z" fill="#fff" stroke="#94a3b8" stroke-width="2"/><path d="M44,0 L44,16 L60,16" fill="#e2e8f0"/><rect x="8" y="24" width="40" height="5" fill="#cbd5e1"/><rect x="8" y="34" width="44" height="5" fill="#cbd5e1"/><rect x="8" y="44" width="30" height="5" fill="#cbd5e1"/><rect x="8" y="58" width="22" height="8" fill="#93c5fd"/></symbol>
+  <symbol id="spark" viewBox="0 0 40 40"><path d="M20,0 Q23,17 40,20 Q23,23 20,40 Q17,23 0,20 Q17,17 20,0 Z" fill="currentColor"/></symbol>
+  <radialGradient id="lampglow"><stop offset="0" stop-color="#fde68a" stop-opacity=".9"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="screenglow"><stop offset="0" stop-color="#5eead4" stop-opacity=".45"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+</defs></svg>
+
+<!-- ============ 1. 2021 · DATA SCIENCE & ML ============ -->
+<section class="fig" id="scene-2021"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#3b2f6b"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g1)"/>
+  <rect x="80" y="70" width="260" height="210" rx="10" fill="#0b1030" stroke="#6b5fa8" stroke-width="10"/>
+  <circle cx="270" cy="130" r="34" fill="#fef3c7"/><circle cx="256" cy="122" r="30" fill="#0b1030"/>
+  <circle cx="140" cy="120" r="3" fill="#fff"/><circle cx="190" cy="200" r="2" fill="#fff"/><circle cx="300" cy="230" r="2.5" fill="#fff"/><circle cx="120" cy="240" r="2" fill="#fff"/>
+  <line x1="210" y1="70" x2="210" y2="280" stroke="#6b5fa8" stroke-width="6"/>
+  <g transform="translate(1160,90)"><rect width="190" height="420" fill="#4a3266"/><rect y="0" width="190" height="10" fill="#5b3f7d"/>
+    <rect x="12" y="20" width="22" height="110" fill="#f87171"/><rect x="38" y="34" width="18" height="96" fill="#60a5fa"/><rect x="60" y="24" width="26" height="106" fill="#fbbf24"/><rect x="92" y="40" width="20" height="90" fill="#34d399"/><rect x="116" y="28" width="24" height="102" fill="#a78bfa"/>
+    <rect y="135" width="190" height="10" fill="#5b3f7d"/><rect x="14" y="160" width="26" height="110" fill="#38bdf8"/><rect x="44" y="176" width="20" height="94" fill="#f472b6"/><rect x="70" y="166" width="30" height="104" fill="#facc15"/><rect x="106" y="184" width="22" height="86" fill="#4ade80"/></g>
+  <ellipse cx="200" cy="470" rx="230" ry="190" fill="url(#lampglow)"/>
+  <path d="M150,520 L190,400 L250,380" stroke="#475569" stroke-width="8" fill="none"/><path d="M215,350 L300,350 L280,400 L232,400 Z" fill="#fbbf24"/>
+  <use href="#smile" x="420" y="120" width="360" height="504" color="#2563eb"/>
+  <g transform="translate(790,150)"><rect width="440" height="290" rx="14" fill="#0f172a" stroke="#334155" stroke-width="8"/>
+    <ellipse cx="220" cy="140" rx="300" ry="220" fill="url(#screenglow)"/>
+    <rect x="24" y="24" width="190" height="16" rx="4" fill="#334155"/><text x="30" y="37" font-size="13" fill="#94a3b8">car_price_model.ipynb</text>
+    <g fill="#60a5fa"><rect x="40" y="200" width="26" height="50"/><rect x="76" y="170" width="26" height="80"/><rect x="112" y="140" width="26" height="110"/><rect x="148" y="110" width="26" height="140"/></g>
+    <g fill="#f472b6"><circle cx="250" cy="220" r="5"/><circle cx="275" cy="196" r="5"/><circle cx="300" cy="184" r="5"/><circle cx="320" cy="150" r="5"/><circle cx="350" cy="140" r="5"/><circle cx="380" cy="110" r="5"/><circle cx="290" cy="210" r="5"/><circle cx="340" cy="168" r="5"/></g>
+    <path d="M240,230 L400,96" stroke="#fbbf24" stroke-width="4" stroke-dasharray="10 6"/>
+    <text x="250" y="60" font-size="22" font-weight="700" fill="#5eead4">R² = 0.87 ✓</text>
+    <rect x="200" y="290" width="40" height="40" fill="#334155"/><rect x="160" y="326" width="120" height="12" rx="5" fill="#334155"/></g>
+  <rect y="560" width="1400" height="140" fill="#5b3a29"/><rect y="560" width="1400" height="14" fill="#7c4f37"/>
+  <use href="#laptopback" x="460" y="490" width="300" height="118"/>
+  <g transform="translate(1000,500)"><rect width="56" height="64" rx="8" fill="#f8fafc"/><path d="M56,14 Q84,18 80,36 Q76,50 56,48" stroke="#f8fafc" stroke-width="8" fill="none"/><path d="M14,-10 Q20,-26 14,-40 M32,-8 Q38,-24 32,-38" stroke="#cbd5e1" stroke-width="4" fill="none" opacity=".7"/></g>
+  <rect x="40" y="610" width="430" height="58" rx="29" fill="#0f172a" opacity=".85"/><text x="70" y="648" font-size="26" font-weight="800" fill="#fff">2021 · <tspan fill="#93c5fd">Data science &amp; ML</tspan></text>
+</svg></section>
+
+<!-- ============ 2. 2022 · CHATGPT MOMENT ============ -->
+<section class="fig" id="scene-2022"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g2)"/>
+  <circle cx="980" cy="330" r="330" fill="#99f6e4" opacity=".35"/>
+  <use href="#wow" x="170" y="150" width="360" height="504" color="#0f766e"/>
+  <use href="#armL" x="170" y="150" width="360" height="504" color="#0f766e"/>
+  <g transform="translate(640,90)">
+    <rect width="660" height="470" rx="26" fill="#fff" stroke="#0f172a" stroke-width="4"/>
+    <rect width="660" height="64" rx="26" fill="#0f172a"/><rect y="40" width="660" height="24" fill="#0f172a"/>
+    <circle cx="36" cy="32" r="9" fill="#f87171"/><circle cx="64" cy="32" r="9" fill="#fbbf24"/><circle cx="92" cy="32" r="9" fill="#4ade80"/>
+    <text x="250" y="40" font-size="20" font-weight="700" fill="#fff">New chat · Dec 2022</text>
+    <rect x="250" y="96" width="380" height="64" rx="20" fill="#2563eb"/><text x="272" y="136" font-size="21" fill="#fff">Explain neural networks simply?</text>
+    <circle cx="56" cy="214" r="24" fill="#10b981"/><path d="M44,214 L54,224 L70,204" stroke="#fff" stroke-width="5" fill="none"/>
+    <rect x="96" y="186" width="520" height="190" rx="20" fill="#f1f5f9"/>
+    <rect x="120" y="212" width="440" height="14" rx="7" fill="#94a3b8"/><rect x="120" y="242" width="470" height="14" rx="7" fill="#94a3b8"/><rect x="120" y="272" width="400" height="14" rx="7" fill="#94a3b8"/><rect x="120" y="302" width="450" height="14" rx="7" fill="#94a3b8"/><rect x="120" y="332" width="240" height="14" rx="7" fill="#94a3b8"/><rect x="370" y="330" width="14" height="20" fill="#0f172a"/>
+    <rect x="30" y="400" width="600" height="48" rx="24" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><text x="56" y="431" font-size="18" fill="#94a3b8">Ask anything…</text>
+  </g>
+  <use href="#spark" x="560" y="80" width="46" height="46" color="#f59e0b"/><use href="#spark" x="600" y="520" width="32" height="32" color="#8b5cf6"/><use href="#spark" x="1320" y="60" width="40" height="40" color="#0ea5e9"/><use href="#spark" x="90" y="110" width="36" height="36" color="#f59e0b"/>
+  <rect x="40" y="610" width="440" height="58" rx="29" fill="#0f172a"/><text x="70" y="648" font-size="26" font-weight="800" fill="#fff">2022 · <tspan fill="#5eead4">ChatGPT arrives</tspan></text>
+</svg></section>
+
+<!-- ============ 3. 2023 · NLP UNDER THE HOOD ============ -->
+<section class="fig" id="scene-2023"><svg viewBox="0 0 1400 700">
+  <rect width="1400" height="700" fill="#fef9ef"/><rect y="590" width="1400" height="110" fill="#e7d9c2"/>
+  <g transform="translate(470,60)"><rect width="880" height="470" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="10"/>
+    <text x="40" y="62" font-size="28" font-weight="800" fill="#334155">Language model = next-word prediction</text>
+    <g font-size="26" font-weight="700" fill="#1e293b">
+      <rect x="40" y="96" width="86" height="54" rx="10" fill="#dbeafe"/><text x="56" y="132">The</text>
+      <rect x="136" y="96" width="80" height="54" rx="10" fill="#dbeafe"/><text x="156" y="132">cat</text>
+      <rect x="226" y="96" width="80" height="54" rx="10" fill="#dbeafe"/><text x="248" y="132">sat</text>
+      <rect x="316" y="96" width="70" height="54" rx="10" fill="#dbeafe"/><text x="334" y="132">on</text>
+      <rect x="396" y="96" width="80" height="54" rx="10" fill="#dbeafe"/><text x="414" y="132">the</text>
+      <rect x="486" y="96" width="90" height="54" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 5"/><text x="518" y="132">?</text></g>
+    <g font-size="22" fill="#334155"><text x="40" y="208">mat</text><rect x="120" y="188" width="310" height="26" rx="6" fill="#8b5cf6"/><text x="444" y="208" font-weight="700">0.62</text>
+      <text x="40" y="250">floor</text><rect x="120" y="230" width="105" height="26" rx="6" fill="#a78bfa"/><text x="238" y="250" font-weight="700">0.21</text>
+      <text x="40" y="292">sofa</text><rect x="120" y="272" width="45" height="26" rx="6" fill="#c4b5fd"/><text x="178" y="292" font-weight="700">0.09</text></g>
+    <g transform="translate(620,180)"><rect width="200" height="56" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/><text x="28" y="36" font-size="20" font-weight="700" fill="#0f766e">Self-attention</text>
+      <rect y="78" width="200" height="56" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="3"/><text x="26" y="114" font-size="20" font-weight="700" fill="#b45309">Feed-forward</text>
+      <rect y="156" width="200" height="56" rx="10" fill="#e0e7ff" stroke="#4338ca" stroke-width="3"/><text x="40" y="192" font-size="20" font-weight="700" fill="#4338ca">Embeddings</text>
+      <path d="M100,212 L100,236 M100,134 L100,156 M100,56 L100,78" stroke="#475569" stroke-width="3"/></g>
+    <text x="40" y="420" font-size="22" fill="#64748b" font-style="italic">→ it predicts likely words, it doesn't look facts up</text>
+  </g>
+  <use href="#smile" x="80" y="160" width="340" height="476" color="#7c3aed"/>
+  <use href="#armR" x="80" y="160" width="340" height="476" color="#7c3aed"/>
+  <g transform="translate(60,560)"><rect width="170" height="30" fill="#ef4444"/><rect x="10" y="-28" width="160" height="28" fill="#3b82f6"/><rect x="-4" y="-56" width="150" height="28" fill="#22c55e"/></g>
+  <rect x="440" y="620" width="430" height="58" rx="29" fill="#0f172a"/><text x="470" y="658" font-size="26" font-weight="800" fill="#fff">2023 · <tspan fill="#c4b5fd">NLP under the hood</tspan></text>
+</svg></section>
+
+<!-- ============ 4. 2024-25 · DEFENCE AI ============ -->
+<section class="fig" id="scene-army"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1410"/><stop offset="1" stop-color="#1c2a1c"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g4)"/>
+  <g transform="translate(260,40)"><rect width="880" height="300" rx="10" fill="#07110b" stroke="#3f6212" stroke-width="6"/>
+    <g stroke="#365314" stroke-width="2" fill="none" opacity=".9"><path d="M20,240 Q120,180 220,210 T420,190 T600,220"/><path d="M20,200 Q140,140 240,170 T420,150 T600,180"/><path d="M40,150 Q150,100 250,130 T430,110 T600,140"/><path d="M80,100 Q170,70 260,90 T440,70 T600,96"/></g>
+    <path d="M180,200 L290,140 L400,170 L520,110" stroke="#84cc16" stroke-width="4" stroke-dasharray="12 8" fill="none"/>
+    <g transform="translate(500,86)"><rect x="-6" y="14" width="56" height="10" rx="5" fill="#a3e635"/><rect x="18" y="4" width="8" height="30" fill="#a3e635"/><circle cx="-6" cy="19" r="8" fill="none" stroke="#a3e635" stroke-width="3"/><circle cx="50" cy="19" r="8" fill="none" stroke="#a3e635" stroke-width="3"/></g>
+    <rect x="270" y="120" width="44" height="40" fill="none" stroke="#facc15" stroke-width="3"/><rect x="380" y="150" width="40" height="36" fill="none" stroke="#facc15" stroke-width="3"/>
+    <g transform="translate(640,20)"><rect width="220" height="120" fill="#0f1f14" stroke="#4d7c0f" stroke-width="3"/><path d="M0,90 L50,60 L90,80 L140,40 L220,70 L220,120 L0,120 Z" fill="#1a2e1a"/><rect x="120" y="50" width="34" height="26" fill="none" stroke="#f87171" stroke-width="3"/><text x="8" y="20" font-size="14" fill="#a3e635">UAV FEED 02</text></g>
+    <g transform="translate(750,230)"><circle r="54" fill="#0f1f14" stroke="#4d7c0f" stroke-width="3"/><circle r="34" fill="none" stroke="#365314" stroke-width="2"/><path d="M0,0 L48,-24 A54,54 0 0,0 26,-47 Z" fill="#84cc16" opacity=".55"/><circle cx="20" cy="-20" r="4" fill="#facc15"/></g>
+    <text x="24" y="34" font-size="18" font-weight="700" fill="#a3e635">21 AGENTS · ONLINE</text><circle cx="232" cy="28" r="7" fill="#4ade80"/>
+  </g>
+  <rect x="1180" y="60" width="180" height="46" rx="10" fill="#14532d" stroke="#4ade80" stroke-width="2"/><text x="1196" y="91" font-size="18" font-weight="800" fill="#bbf7d0">AIR-GAPPED</text>
+  <rect x="1180" y="118" width="180" height="46" rx="10" fill="#1c1917" stroke="#a8a29e" stroke-width="2"/><text x="1200" y="149" font-size="18" font-weight="800" fill="#e7e5e4">ON-PREM LLM</text>
+  <use href="#soldier" x="20" y="380" width="230" height="300"/>
+  <use href="#soldier" x="1150" y="380" width="230" height="300"/>
+  <use href="#focus" x="510" y="230" width="340" height="476" color="#1f2937"/>
+  <use href="#lanyard" x="640" y="530" width="80" height="140"/>
+  <rect y="610" width="1400" height="90" fill="#27272a"/><rect y="610" width="1400" height="10" fill="#3f3f46"/>
+  <g transform="translate(330,520)"><rect width="180" height="100" rx="8" fill="#0f1f14" stroke="#4d7c0f" stroke-width="3"/><path d="M20,70 L60,40 L100,55 L150,25" stroke="#84cc16" stroke-width="3" fill="none"/></g>
+  <g transform="translate(880,520)"><rect width="180" height="100" rx="8" fill="#0f1f14" stroke="#4d7c0f" stroke-width="3"/><rect x="20" y="22" width="90" height="10" fill="#4d7c0f"/><rect x="20" y="42" width="130" height="10" fill="#4d7c0f"/><rect x="20" y="62" width="70" height="10" fill="#4d7c0f"/></g>
+  <g transform="translate(1100,540)"><line x1="0" y1="0" x2="0" y2="70" stroke="#a8a29e" stroke-width="4"/><rect x="2" y="0" width="66" height="14" fill="#ff9933"/><rect x="2" y="14" width="66" height="14" fill="#fff"/><rect x="2" y="28" width="66" height="14" fill="#138808"/><circle cx="35" cy="21" r="5" fill="none" stroke="#000080" stroke-width="1.6"/></g>
+  <rect x="40" y="632" width="560" height="54" rx="27" fill="#000" opacity=".8"/><text x="66" y="668" font-size="25" font-weight="800" fill="#fff">2024–25 · <tspan fill="#a3e635">Defence AI · 21 agents</tspan></text>
+</svg></section>
+
+<!-- ============ 5. 2025-26 · AGENTIC AP ON AZURE ============ -->
+<section class="fig" id="scene-azure"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#eff6ff"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g5)"/>
+  <g transform="translate(520,30)" fill="#fff"><circle cx="80" cy="70" r="50"/><circle cx="150" cy="50" r="64"/><circle cx="230" cy="74" r="48"/><rect x="40" y="70" width="230" height="52" rx="26"/></g>
+  <text x="600" y="130" font-size="30" font-weight="800" fill="#2563eb">Azure</text>
+  <g transform="translate(40,90)"><rect width="150" height="100" rx="10" fill="#fff" stroke="#2563eb" stroke-width="4"/><path d="M0,0 L75,55 L150,0" stroke="#2563eb" stroke-width="4" fill="none"/><text x="18" y="132" font-size="18" font-weight="700" fill="#1e3a8a">every 5 min</text></g>
+  <use href="#doc" x="220" y="60" width="54" height="70" transform="rotate(-12 247 95)"/><use href="#doc" x="290" y="130" width="54" height="70" transform="rotate(10 317 165)"/><use href="#doc" x="390" y="40" width="54" height="70" transform="rotate(-4 417 75)"/>
+  <path d="M360,170 Q420,170 470,210" stroke="#64748b" stroke-width="4" stroke-dasharray="10 8" fill="none"/>
+  <use href="#grin" x="80" y="230" width="320" height="448" color="#4f46e5"/>
+  <path d="M172,392 Q240,110 308,392" stroke="#0f172a" stroke-width="10" fill="none"/><rect x="158" y="372" width="28" height="54" rx="12" fill="#0f172a"/><rect x="294" y="372" width="28" height="54" rx="12" fill="#0f172a"/><path d="M172,420 Q190,470 230,470" stroke="#0f172a" stroke-width="5" fill="none"/><circle cx="234" cy="470" r="7" fill="#0f172a"/>
+  <rect x="470" y="470" width="900" height="40" rx="20" fill="#334155"/><g fill="#64748b"><circle cx="500" cy="490" r="12"/><circle cx="800" cy="490" r="12"/><circle cx="1100" cy="490" r="12"/><circle cx="1340" cy="490" r="12"/></g>
+  <use href="#robot" x="520" y="290" width="140" height="175"/><use href="#robot" x="760" y="290" width="140" height="175"/><use href="#robot" x="1000" y="290" width="140" height="175"/>
+  <g font-size="20" font-weight="800" text-anchor="middle"><rect x="530" y="250" width="120" height="34" rx="17" fill="#2563eb"/><text x="590" y="274" fill="#fff">Extract</text>
+    <rect x="770" y="250" width="120" height="34" rx="17" fill="#7c3aed"/><text x="830" y="274" fill="#fff">Match</text>
+    <rect x="1010" y="250" width="120" height="34" rx="17" fill="#0f766e"/><text x="1070" y="274" fill="#fff">Approve</text></g>
+  <use href="#doc" x="672" y="408" width="44" height="58"/><use href="#doc" x="912" y="408" width="44" height="58"/>
+  <g transform="translate(1180,380)"><rect width="90" height="80" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/><path d="M22,40 L40,58 L70,22" stroke="#16a34a" stroke-width="8" fill="none"/></g>
+  <text x="1170" y="370" font-size="22" font-weight="800" fill="#166534">ERP-ready</text>
+  <g transform="translate(1060,40)"><rect width="300" height="150" rx="18" fill="#fff" stroke="#c7d2fe" stroke-width="3"/><text x="24" y="70" font-size="52" font-weight="900" fill="#4f46e5">70%</text><text x="150" y="58" font-size="18" fill="#475569">less manual</text><text x="150" y="80" font-size="18" fill="#475569">effort</text><text x="24" y="128" font-size="30" font-weight="900" fill="#2563eb">92%+</text><text x="120" y="126" font-size="18" fill="#475569">extraction</text></g>
+  <rect y="600" width="1400" height="100" fill="#cbd5e1"/>
+  <rect x="440" y="620" width="560" height="58" rx="29" fill="#0f172a"/><text x="470" y="658" font-size="26" font-weight="800" fill="#fff">2025–26 · <tspan fill="#93c5fd">Agentic AP on Azure</tspan></text>
+</svg></section>
+
+<!-- ============ 6. CLIENT DEMO ============ -->
+<section class="fig" id="scene-demo"><svg viewBox="0 0 1400 700">
+  <rect width="1400" height="700" fill="#f5f0e8"/><rect y="0" width="1400" height="60" fill="#e7dfd2"/>
+  <g transform="translate(560,70)"><rect width="780" height="400" rx="14" fill="#0f172a"/><rect x="20" y="20" width="740" height="360" rx="8" fill="#f8fafc"/>
+    <text x="44" y="64" font-size="24" font-weight="800" fill="#0f172a">AP Command Center</text>
+    <g transform="translate(44,90)"><rect width="200" height="96" rx="12" fill="#ede9fe"/><text x="18" y="56" font-size="40" font-weight="900" fill="#6d28d9">70%</text><text x="18" y="82" font-size="15" fill="#475569">less manual effort</text></g>
+    <g transform="translate(264,90)"><rect width="200" height="96" rx="12" fill="#dbeafe"/><text x="18" y="56" font-size="40" font-weight="900" fill="#1d4ed8">92%+</text><text x="18" y="82" font-size="15" fill="#475569">extraction accuracy</text></g>
+    <g transform="translate(484,90)"><rect width="250" height="96" rx="12" fill="#dcfce7"/><text x="18" y="40" font-size="17" font-weight="700" fill="#166534">≥90% auto-approve</text><text x="18" y="70" font-size="17" font-weight="700" fill="#b45309">&lt;90% → human</text></g>
+    <g transform="translate(44,210)"><rect width="690" height="150" rx="12" fill="#fff" stroke="#e2e8f0" stroke-width="2"/><g fill="#60a5fa"><rect x="30" y="90" width="40" height="40"/><rect x="90" y="70" width="40" height="60"/><rect x="150" y="56" width="40" height="74"/><rect x="210" y="40" width="40" height="90"/><rect x="270" y="30" width="40" height="100"/></g><path d="M360,110 L430,90 L500,96 L570,60 L650,40" stroke="#10b981" stroke-width="5" fill="none"/></g></g>
+  <use href="#grin" x="250" y="150" width="340" height="476" color="#0f766e"/>
+  <use href="#armR" x="250" y="150" width="340" height="476" color="#0f766e"/>
+  <rect y="540" width="1400" height="160" fill="#8b6b4a"/><rect y="540" width="1400" height="18" fill="#a07d58"/>
+  <g transform="translate(40,430)"><circle cx="70" cy="60" r="52" fill="#334155"/><path d="M0,200 Q10,120 70,110 Q130,120 140,200 Z" fill="#475569"/></g>
+  <g transform="translate(830,440)"><circle cx="70" cy="60" r="52" fill="#3f2a1e"/><path d="M0,200 Q10,120 70,110 Q130,120 140,200 Z" fill="#64748b"/></g>
+  <g transform="translate(1030,430)"><circle cx="70" cy="60" r="52" fill="#1f2937"/><path d="M18,40 Q70,-4 122,40 L122,60 Q70,20 18,60 Z" fill="#111827"/><path d="M0,200 Q10,120 70,110 Q130,120 140,200 Z" fill="#334155"/></g>
+  <g transform="translate(1180,350)"><path d="M0,0 L150,0 Q170,0 170,20 L170,70 Q170,90 150,90 L60,90 L30,120 L36,90 L20,90 Q0,90 0,70 Z" fill="#fff" stroke="#0f172a" stroke-width="3"/><text x="22" y="56" font-size="24" font-weight="800" fill="#16a34a">Ship it! ✓</text></g>
+  <rect x="40" y="628" width="520" height="56" rx="28" fill="#0f172a"/><text x="68" y="665" font-size="25" font-weight="800" fill="#fff">PoC → <tspan fill="#5eead4">client demo</tspan> → production</text>
+</svg></section>
+
+<!-- ============ 7. 2026 · WHO VALIDATES THE AGENT ============ -->
+<section class="fig" id="scene-validate"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1f2"/><stop offset="1" stop-color="#f5f3ff"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g7)"/>
+  <use href="#robot" x="60" y="220" width="200" height="250"/>
+  <path d="M250,330 L330,330" stroke="#64748b" stroke-width="5" stroke-dasharray="10 8"/>
+  <use href="#doc" x="320" y="270" width="96" height="122" transform="rotate(-6 368 331)"/>
+  <use href="#focus" x="430" y="150" width="340" height="476" color="#be123c"/>
+  <use href="#armL" x="430" y="150" width="340" height="476" color="#be123c"/>
+  <g transform="translate(230,230)"><circle cx="70" cy="70" r="62" fill="#e0f2fe" fill-opacity=".55" stroke="#0f172a" stroke-width="12"/><line x1="116" y1="116" x2="170" y2="170" stroke="#0f172a" stroke-width="18" stroke-linecap="round"/><text x="34" y="80" font-size="30" font-weight="900" fill="#dc2626">31≠30</text></g>
+  <g transform="translate(820,60)" font-weight="900" text-anchor="middle">
+    <g transform="rotate(-8 120 60)"><rect width="240" height="110" rx="12" fill="none" stroke="#16a34a" stroke-width="8"/><text x="120" y="76" font-size="54" fill="#16a34a">PASS</text></g>
+    <g transform="translate(280,10) rotate(6 120 60)"><rect width="240" height="110" rx="12" fill="none" stroke="#dc2626" stroke-width="8"/><text x="120" y="76" font-size="54" fill="#dc2626">FAIL</text></g>
+    <g transform="translate(0,160) rotate(4 120 60)"><rect width="240" height="110" rx="12" fill="none" stroke="#d97706" stroke-width="8"/><text x="120" y="74" font-size="44" fill="#d97706">BLOCKED</text></g>
+    <g transform="translate(280,160) rotate(-5 120 60)"><rect width="240" height="110" rx="12" fill="none" stroke="#7c3aed" stroke-width="8"/><text x="120" y="76" font-size="50" fill="#7c3aed">REVIEW</text></g></g>
+  <g transform="translate(900,400)"><rect width="300" height="150" rx="14" fill="#fde68a" stroke="#b45309" stroke-width="4"/><rect y="-24" width="120" height="30" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="4"/><text x="28" y="66" font-size="28" font-weight="800" fill="#78350f">EVIDENCE</text><text x="28" y="106" font-size="22" font-weight="700" fill="#92400e">SHA-256 ✓  44/44 ✓</text>
+    <g transform="translate(236,96)"><rect width="44" height="38" rx="6" fill="#78350f"/><path d="M8,0 L8,-12 Q22,-30 36,-12 L36,0" stroke="#78350f" stroke-width="6" fill="none"/></g></g>
+  <rect y="610" width="1400" height="90" fill="#e2e8f0"/>
+  <rect x="40" y="625" width="560" height="58" rx="29" fill="#0f172a"/><text x="68" y="663" font-size="25" font-weight="800" fill="#fff">2026 · <tspan fill="#fda4af">Who validates the agent?</tspan></text>
+</svg></section>
+
+<!-- ============ 8. LEARNING · CERTIFICATIONS & EVENTS ============ -->
+<section class="fig" id="scene-learning"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset=".55" stop-color="#fdba74"/><stop offset="1" stop-color="#fef3c7"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g8)"/>
+  <!-- Hyderabad skyline: Charminar silhouette -->
+  <g transform="translate(980,190)" fill="#9a3412" opacity=".55"><rect x="0" y="60" width="26" height="250"/><rect x="200" y="60" width="26" height="250"/><path d="M-4,60 L13,10 L30,60 Z"/><path d="M196,60 L213,10 L230,60 Z"/><rect x="26" y="140" width="174" height="170"/><path d="M60,310 L60,220 Q113,150 166,220 L166,310 Z" fill="#fdba74"/><rect x="20" y="120" width="186" height="20"/></g>
+  <g fill="#c2410c" opacity=".35"><rect x="700" y="300" width="70" height="200"/><rect x="790" y="250" width="60" height="250"/><rect x="1250" y="280" width="80" height="220"/><rect x="870" y="330" width="80" height="170"/></g>
+  <rect y="500" width="1400" height="200" fill="#7c2d12"/>
+  <g transform="translate(60,60)"><rect width="250" height="170" rx="8" fill="#fff" stroke="#b45309" stroke-width="8"/><text x="24" y="50" font-size="20" font-weight="800" fill="#1e3a8a">CERTIFIED</text><rect x="24" y="66" width="180" height="10" fill="#cbd5e1"/><rect x="24" y="86" width="140" height="10" fill="#cbd5e1"/><circle cx="200" cy="128" r="26" fill="#f59e0b"/><path d="M188,150 L184,176 L200,166 L216,176 L212,150" fill="#dc2626"/></g>
+  <g transform="translate(340,90)"><rect width="200" height="140" rx="8" fill="#fff" stroke="#1d4ed8" stroke-width="8"/><text x="20" y="44" font-size="18" font-weight="800" fill="#7c3aed">AGENTS ✓</text><rect x="20" y="60" width="150" height="9" fill="#cbd5e1"/><rect x="20" y="78" width="110" height="9" fill="#cbd5e1"/><circle cx="160" cy="108" r="20" fill="#3b82f6"/></g>
+  <text x="70" y="290" font-size="30" font-weight="900" fill="#7c2d12">8 certifications</text>
+  <text x="70" y="330" font-size="22" font-weight="700" fill="#9a3412">Microsoft · Anthropic · OpenAI</text>
+  <text x="70" y="360" font-size="22" font-weight="700" fill="#9a3412">Intel · CrewAI · IBM · more</text>
+  <use href="#grin" x="420" y="160" width="340" height="476" color="#1d4ed8"/>
+  <use href="#lanyard" x="550" y="460" width="80" height="140"/>
+  <use href="#armL" x="420" y="160" width="340" height="476" color="#1d4ed8"/>
+  <g transform="translate(270,372)"><rect width="130" height="96" rx="6" fill="#fff" stroke="#16a34a" stroke-width="6"/><text x="16" y="40" font-size="16" font-weight="800" fill="#166534">CERTIFICATE</text><rect x="16" y="54" width="90" height="8" fill="#cbd5e1"/><circle cx="104" cy="74" r="12" fill="#f59e0b"/></g>
+  <g transform="translate(820,560)"><rect width="520" height="110" rx="16" fill="#fff7ed" opacity=".95"/><text x="24" y="44" font-size="22" font-weight="800" fill="#7c2d12">Fabric Day · Grafana &amp; Friends · NVIDIA</text><text x="24" y="84" font-size="22" font-weight="800" fill="#7c2d12">DevDay IIITH · Google Cloud AI · APL</text></g>
+  <rect x="40" y="620" width="520" height="58" rx="29" fill="#0f172a"/><text x="68" y="658" font-size="25" font-weight="800" fill="#fff">Hyderabad · <tspan fill="#fdba74">never stop learning</tspan></text>
+</svg></section>
+
+<!-- ============ 9. SIDE QUESTS ============ -->
+<section class="fig" id="scene-sidequests"><svg viewBox="0 0 1400 700">
+  <defs><linearGradient id="g9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+  <rect width="1400" height="700" fill="url(#g9)"/>
+  <circle cx="1300" cy="80" r="36" fill="#fef3c7"/><circle cx="1286" cy="72" r="32" fill="#020617"/>
+  <g fill="#fff"><circle cx="100" cy="60" r="2"/><circle cx="300" cy="40" r="2.5"/><circle cx="700" cy="30" r="2"/><circle cx="1100" cy="50" r="2"/><circle cx="900" cy="80" r="1.6"/></g>
+  <g transform="translate(60,90)"><rect width="380" height="250" rx="12" fill="#0c4a6e" stroke="#334155" stroke-width="8"/><path d="M0,160 Q48,130 96,160 T192,160 T288,160 T384,160 L384,250 L0,250 Z" fill="#0ea5e9"/><path d="M0,190 Q48,160 96,190 T192,190 T288,190 T384,190 L384,250 L0,250 Z" fill="#38bdf8"/><rect x="250" y="30" width="70" height="110" rx="12" fill="#e2e8f0"/><rect x="258" y="44" width="54" height="72" rx="4" fill="#0f172a"/><path d="M270,80 Q285,64 300,80" stroke="#5eead4" stroke-width="4" fill="none"/><text x="20" y="44" font-size="22" font-weight="800" fill="#e0f2fe">FloodLine</text></g>
+  <g transform="translate(960,90)"><rect width="380" height="250" rx="12" fill="#1e1b4b" stroke="#334155" stroke-width="8"/><path d="M20,230 L130,90 L190,160 L250,70 L360,230 Z" fill="#6366f1"/><path d="M250,70 L280,108 L222,108 Z" fill="#fff"/><path d="M20,200 L90,200 L110,170 L130,230 L150,190 L360,190" stroke="#f472b6" stroke-width="5" fill="none"/><text x="20" y="44" font-size="22" font-weight="800" fill="#e0e7ff">Calm Summit</text></g>
+  <g transform="translate(60,370)"><rect width="300" height="190" rx="12" fill="#14532d" stroke="#334155" stroke-width="8"/><g stroke="#bbf7d0" stroke-width="2" opacity=".7"><line x1="50" y1="0" x2="50" y2="190"/><line x1="100" y1="0" x2="100" y2="190"/><line x1="150" y1="0" x2="150" y2="190"/><line x1="200" y1="0" x2="200" y2="190"/><line x1="250" y1="0" x2="250" y2="190"/></g><circle cx="120" cy="110" r="9" fill="#fbbf24"/><circle cx="190" cy="80" r="9" fill="#f87171"/><path d="M120,110 Q160,60 190,80" stroke="#fff" stroke-width="3" stroke-dasharray="6 5" fill="none"/><text x="16" y="34" font-size="20" font-weight="800" fill="#dcfce7">Big Data Bowl</text></g>
+  <g transform="translate(1040,370)"><rect width="300" height="190" rx="12" fill="#3b0764" stroke="#334155" stroke-width="8"/><text x="18" y="36" font-size="20" font-weight="800" fill="#f3e8ff">Sentry traces</text><g fill="#c084fc"><rect x="20" y="60" width="200" height="16" rx="4"/><rect x="50" y="86" width="140" height="16" rx="4"/><rect x="80" y="112" width="90" height="16" rx="4" fill="#f87171"/><rect x="50" y="138" width="180" height="16" rx="4"/></g></g>
+  <use href="#smile" x="520" y="140" width="360" height="504" color="#475569"/>
+  <use href="#laptopback" x="560" y="480" width="280" height="110"/>
+  <rect y="580" width="1400" height="120" fill="#3f2a1e"/><rect y="580" width="1400" height="12" fill="#5b3a29"/>
+  <g transform="translate(400,500)"><path d="M10,0 L70,0 L64,50 Q40,70 16,50 Z" fill="#fbbf24"/><path d="M10,10 Q-14,14 4,38 M70,10 Q94,14 76,38" stroke="#fbbf24" stroke-width="7" fill="none"/><rect x="30" y="60" width="20" height="16" fill="#fbbf24"/><rect x="14" y="76" width="52" height="10" fill="#b45309"/></g>
+  <g transform="translate(940,520)"><rect width="56" height="64" rx="8" fill="#e2e8f0"/><path d="M56,14 Q84,18 80,36 Q76,50 56,48" stroke="#e2e8f0" stroke-width="8" fill="none"/></g>
+  <rect x="40" y="620" width="600" height="58" rx="29" fill="#fff" opacity=".95"/><text x="68" y="658" font-size="25" font-weight="800" fill="#0f172a">Nights &amp; weekends · <tspan fill="#7c3aed">building in public</tspan></text>
+</svg></section>
+</body></html>
