@@ -13,7 +13,7 @@ for _line in (ROOT / ".env").read_text(encoding="utf-8").splitlines():
         os.environ.setdefault(_k.strip(), _v.strip())
 STATE = ROOT / "var" / "devto_waste.json"
 RAW = "https://raw.githubusercontent.com/radhirsh/ai-engineer-field-guide/main/waste/"
-TITLE = "I Threw a Broken Mirror Into the Dustbin. I Never Thought About Whose Hands Would Touch It Next. 💔"
+TITLE = "Whose Hands Touch It Next? A Broken Mirror, a Dustbin, and the Woman Who Cleans Up After Us"
 TAGS = ["ai", "india", "socialgood", "discuss"]
 
 
@@ -47,7 +47,7 @@ def main():
     else:
         body = "\n".join(l for l in body.splitlines() if "{VIDEO}" not in l)
     article = {"title": TITLE, "body_markdown": body,
-               "tags": TAGS, "main_image": RAW + "images/img01-cover.jpg",
+               "tags": TAGS, "main_image": RAW + "images/w01-cover.jpg",
                "description": "A broken mirror, a plate of fish bones and an elderly woman with wounded hands. One uncomfortable question about technology, responsibility and the people who clean up after us."}
     if args.publish:
         article["published"] = True

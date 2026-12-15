@@ -1,4 +1,4 @@
-![A dustbin with a broken mirror, and the woman who will handle it](IMG/img01-cover.jpg)
+![A dustbin with a broken mirror, and the woman who will handle it](IMG/w01-cover.jpg)
 
 > A broken mirror. A plate of fish bones. An elderly woman with wounded hands. And one uncomfortable question that changed how I look at technology, responsibility, and the people who clean up after us.
 
@@ -18,15 +18,13 @@ Good food. Family conversations. A movie.
 
 Nothing extraordinary.
 
-![A weekend meal of fish curry and fish fry](IMG/img02-lunch.jpg)
+![A weekend meal of fish curry and fish fry](IMG/w02-lunch.jpg)
 
 After finishing our meal, we scraped the leftover fish bones into the dustbin.
 
 Just like we always do.
 
 The next morning, my brother-in-law was trimming his beard when the mirror slipped and broke.
-
-![The mirror broke while my brother-in-law was trimming his beard](IMG/img03-beard.jpg)
 
 I collected the broken pieces, put them into a carry bag, and threw the bag into the same dustbin.
 
@@ -38,7 +36,7 @@ A few other things we didn't want to touch.
 
 Everything went into that one dustbin.
 
-![Broken glass dropped into a dustbin full of fish bones and peels](IMG/img04-careless.jpg)
+![Broken glass dropped into a dustbin full of fish bones and peels](IMG/w04-careless.jpg)
 
 And honestly, I didn't think twice about any of it.
 
@@ -64,7 +62,7 @@ And suddenly, for no particular reason, a thought crossed my mind.
 
 *"What happened to that broken mirror I threw away?"*
 
-![The moment the question hit me at work](IMG/img05-office.jpg)
+![The moment the question hit me at work](IMG/w05-office.jpg)
 
 I stopped for a moment.
 
@@ -98,7 +96,7 @@ And the most uncomfortable realization was this:
 
 I couldn't get that thought out of my head.
 
-![Where our garbage goes every morning](IMG/img06-van.jpg)
+![Where our garbage goes every morning](IMG/w06-van.jpg)
 
 ## 👵 Then I Met the Woman Who Handles Our Garbage
 
@@ -116,7 +114,7 @@ She allowed me to visit her home.
 
 And what I saw there is something I will never forget.
 
-![The woman behind our clean streets (illustration)](IMG/img07-woman.jpg)
+![The woman behind our clean streets (illustration)](IMG/w07-woman.jpg)
 
 There were wounds on her body.
 
@@ -132,7 +130,7 @@ Not because it was safe.
 
 But because this work was part of how she earned her living.
 
-![The hands that handle our waste (illustration)](IMG/img08-hands.jpg)
+![The hands that handle our waste (illustration)](IMG/w08-hands.jpg)
 
 I kept thinking about the mirror I had thrown away.
 
@@ -150,7 +148,7 @@ I spend my days typing on a keyboard, working with artificial intelligence and b
 
 She spends her days separating the things people like me throw away.
 
-![Two hands, two different worlds](IMG/img09-twohands.jpg)
+![Two hands, two different worlds](IMG/w09-twohands.jpg)
 
 > **My hands help me earn a living through technology. Her hands help her earn a living by handling our waste.**
 
@@ -183,7 +181,7 @@ We wash our hands.
 
 We move on with our lives.
 
-![The hidden danger inside our dustbins](IMG/img10-danger.jpg)
+![The hidden danger inside our dustbins](IMG/w10-danger.jpg)
 
 But somewhere, another person may be opening those bags.
 
@@ -271,7 +269,7 @@ Imagine a pair of gloves equipped with sensors and AI that could warn a waste wo
 
 > ⚠️ *"Sharp object detected. Be careful."*
 
-![A prototype smart glove, tested with the people who would wear it](IMG/img11-glove.jpg)
+![A prototype smart glove, tested with the people who would wear it](IMG/w11-glove.jpg)
 
 It sounded exciting.
 
@@ -303,7 +301,7 @@ The assistant responds in your language:
 
 *"This is sharp waste. Wrap it securely in thick cardboard, label it SHARP, and follow your municipality's designated disposal instructions."*
 
-![Asking "which bin?" before throwing something away](IMG/img12-whichbin.jpg)
+![Asking "which bin?" before throwing something away](IMG/w12-whichbin.jpg)
 
 The same assistant could help with:
 
@@ -328,7 +326,7 @@ Imagine a simple warning label. A clearly marked package for sharp waste. Someth
 
 *"Danger. Sharp objects inside."*
 
-![A clearly marked package of sharp waste](IMG/img13-warning.jpg)
+![A clearly marked package of sharp waste](IMG/w13-warning.jpg)
 
 Even better, imagine an AI assistant that reminds households to package hazardous items safely before disposal.
 
@@ -342,7 +340,7 @@ Think about the waste we commonly see in Indian households: coconut shells, temp
 
 Different regions have different habits, materials, and disposal practices. If we want AI systems that understand Indian household waste, we need representative data from Indian communities.
 
-![Students and engineers building an open waste dataset together](IMG/img14-dataset.jpg)
+![Students and engineers building an open waste dataset together](IMG/w14-dataset.jpg)
 
 What if we created an open-source dataset of waste images?
 
@@ -363,6 +361,8 @@ Imagine an apartment community receiving a weekly report. Not to embarrass resid
 - What should residents learn this week?
 
 With worker consent and appropriate privacy safeguards, AI could help identify recurring problems. Apartment associations could then educate residents and improve collection practices.
+
+![An apartment community learning to segregate, with the worker as a respected voice](IMG/w16-community.jpg)
 
 The purpose should be to make the worker's job safer, not add another burden to her day.
 
@@ -471,7 +471,7 @@ But somewhere, someone may have to open that bag. Someone may have to put their 
 
 And that person might be a mother. A grandmother. Someone working through pain because their family depends on their income.
 
-![A future where nobody is forgotten](IMG/img15-hope.jpg)
+![A future where nobody is forgotten](IMG/w15-hope.jpg)
 
 So before you throw something away, pause for just one second. Ask yourself:
 
