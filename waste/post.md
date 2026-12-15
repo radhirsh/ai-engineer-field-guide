@@ -1,120 +1,490 @@
-![Whose hand touches it next?](IMG/cover.png)
+![A dustbin with a broken mirror, and the woman who will handle it](IMG/img01-cover.jpg)
 
-> **TL;DR.** One ordinary weekend, my family threw fish bones, a broken mirror, banana peels and everything else into one dustbin without a second thought. A few days later I met the woman who sorts that waste by hand, and saw what it does to her body. This post is about her, about why we AI engineers keep building for the top of the pyramid, and about a few small, cheap things we could build for the people at the bottom. I don't have all the answers. I'm asking for help.
+> A broken mirror. A plate of fish bones. An elderly woman with wounded hands. And one uncomfortable question that changed how I look at technology, responsibility, and the people who clean up after us.
 
-## A very good fish curry
+🎥 **Prefer to watch?** {VIDEO}
 
-Last weekend my brother-in-law and I had the tastiest fish curry and fish fry. We ate, watched a movie and, like every family, scraped the fish bones off our plates straight into the dustbin.
+*All images in this story are AI-generated illustrations inspired by a real experience. They are for storytelling only and do not depict the actual people.*
 
-The next morning a mirror in the house broke. Without any hesitation, we put the pieces into a carry bag and dropped it in the same dustbin. Then the banana peels. Then anything that smelled bad, or that I felt disgusted to touch. If I didn't want to touch it, it went in the bin.
+This is not a story about artificial intelligence. At least, it didn't start that way.
 
-That's the deal we all make with the dustbin: **once it's in there, it's not my problem.**
+## 🍛 It Started With a Delicious Fish Curry
 
-![Movie night, then everything into one bin](IMG/fishcurry.png)
+Last weekend was just another happy weekend at home.
 
-A van comes every morning at 7 or 8 and takes it all away. I never thought about what happens next.
+My brother-in-law and I were enjoying a delicious fish curry and fish fry.
 
-## The thought that hit me at my desk
+Good food. Family conversations. A movie.
 
-A few days later I was at the office, in the middle of work, and out of nowhere I thought:
+Nothing extraordinary.
 
-*Where did that broken glass go?*
+![A weekend meal of fish curry and fish fry](IMG/img02-lunch.jpg)
 
-Someone opens that bag. In our area it's an elderly woman who splits the waste by hand: what can be sold, what is wet, what is dry. She doesn't know there is broken glass in a carry bag. She doesn't know there are fish bones mixed in with the vegetable peels. Her hands go in first.
+After finishing our meal, we scraped the leftover fish bones into the dustbin.
 
-The glass can cut her hand. The fish bones can prick her fingers. And I had put both there without a single thought.
+Just like we always do.
 
-![The thought at my desk, and the bag she opens next morning](IMG/realize.png)
+The next morning, my brother-in-law was trimming his beard when the mirror slipped and broke.
 
-## I went to meet her
+![The mirror broke while my brother-in-law was trimming his beard](IMG/img03-beard.jpg)
 
-I couldn't stop thinking about it, so I went and met her. She let me visit her home.
+I collected the broken pieces, put them into a carry bag, and threw the bag into the same dustbin.
 
-What I saw stayed with me. Her body had wounds. Her skin had allergies, rashes and infections. She has many health problems, and she still does this work every single day, cleaning up after people like me who never once thought about her.
+Then came the banana peels.
 
-To me, she is like a god doing this job. And we keep making it harder for her:
+Some leftover food.
 
-- **Children's diapers go into the food waste.** Someone has to separate them by hand.
-- **Broken glass, blades and medicines go into ordinary carry bags.** Nothing tells her it's dangerous.
-- **Wet and dry waste are mixed together**, so everything is wet, smelly and harder to sort.
+A few other things we didn't want to touch.
 
-We are the educated ones. We have degrees. And we still don't know, or don't care, how to separate our own waste.
+Everything went into that one dustbin.
 
-## "Segregation is a waste of time"
+![Broken glass dropped into a dustbin full of fish bones and peels](IMG/img04-careless.jpg)
 
-In many Indian families, segregating waste is treated as a waste of time. Three bins feel like a burden. Wrapping glass in newspaper feels unnecessary.
+And honestly, I didn't think twice about any of it.
 
-But that time doesn't disappear. **We just hand it to someone else, along with the risk.** Every minute we save by not separating, someone spends with bare hands.
+Why would I?
 
-There is also a silent economy here. The plastic, iron and metal she pulls out can be sold, and that income matters to her family. So the work goes on quietly, while the diseases build up quietly too.
+Every morning, around 7 or 8, a garbage collection vehicle arrives.
 
-## Where is AI in all this?
+Someone takes our waste away.
 
-I'm an AI engineer, and this question has been bothering me:
+Our house becomes clean.
 
-**Everywhere, AI is about advancement.** Faster code, smarter chatbots, better ads, bigger models. But who is building for garbage collectors, drainage cleaners and waste sorters?
+Our responsibility feels complete.
 
-I haven't seen many software teams working on their problems. They are not "customers". They don't download apps. They don't appear in anyone's market-size slide. So nobody builds for them.
+At least, that's what I believed.
 
-My first idea was a pair of smart gloves: rechargeable, with a sensor and AI that warns "sharp object" before her hand touches it. Then I was honest with myself: that's expensive, it's hard to build, and the people who need it most could never afford it.
+Until one question completely disturbed my peace.
 
-So I started thinking smaller and cheaper.
+## 💭 A Question That Suddenly Hit Me at Work
 
-## Ideas that could actually work (and cost almost nothing)
+A few days later, I was sitting in my office, working on my usual tasks.
 
-None of these are finished products. They are starting points, and I'd love your feedback.
+And suddenly, for no particular reason, a thought crossed my mind.
 
-### 1. "Which bin?" for every household, in our own languages
+*"What happened to that broken mirror I threw away?"*
 
-Most of the problem starts at home, before the waste ever reaches her. A simple phone app or WhatsApp bot:
+![The moment the question hit me at work](IMG/img05-office.jpg)
 
-- Point the camera at an item, or just say "broken mirror" in Telugu, Hindi or Tamil.
-- It tells you **which bin** (wet, dry or hazardous) and **how to pack it safely**: "Wrap glass in newspaper and write SHARP on it."
-- Small open vision and speech models can run on a phone today. There's no expensive hardware involved.
+I stopped for a moment.
 
-The AI isn't the hard part. Making it as easy as sending a WhatsApp message is.
+Then another question followed.
 
-![Ask before you throw: three bins and one red label](IMG/whichbin.png)
+*"Who opens that bag?"*
 
-### 2. A "danger inside" signal
+And then another.
 
-Something as simple as a red sticker or a red bag for sharp and hazardous waste, so the person opening it knows *before* her hand goes in. AI can help by reminding a household, the moment they log broken glass in the app, to use the red bag.
+*"What if someone puts their hand inside without knowing there is broken glass?"*
 
-### 3. An open dataset of Indian household waste
+I started thinking about everything we had thrown away.
 
-This is the gap I can most realistically help close. Most waste-sorting datasets come from other countries. Indian waste looks different: multi-layer chips packets, coconut shells, temple flowers, diapers wrapped in newspaper. Without our own data, any model will fail on our dustbins.
+The sharp fish bones.
 
-An open, community-built image dataset (collected with consent, with no faces and no addresses) would let anyone in India build sorting tools, from apps to recycling-plant robots.
+The broken mirror.
 
-### 4. Feedback for apartment communities
+The dirty food waste.
 
-When the collector notices mixed waste or unwrapped glass, she takes a quick photo. The model tags the problem and the apartment association gets a weekly "segregation score". There's no shaming of individuals, just a nudge for the whole community. People change faster when their neighbours are watching.
+The things we ourselves didn't want to touch.
 
-### 5. Health access, not health diagnosis
+Someone else would have to touch them.
 
-I'm not going to pretend an app can treat skin infections. But a simple voice bot could connect sanitation workers to free health camps, government schemes and nearby clinics, in their own language, without any reading or forms.
+Someone else would have to separate them.
 
-### 6. The non-AI part we can do today
+Someone else would have to deal with the danger we had casually thrown away.
 
-Not everything needs AI:
+And the most uncomfortable realization was this:
 
-- Wrap broken glass in thick newspaper or cardboard and write **SHARP** on it.
-- Wrap diapers and sanitary waste separately and mark them.
-- Keep wet waste (fish bones included) in a closed bag, apart from dry waste.
-- Give your waste collector gloves, water and respect. Ask how she's doing.
+> **I had protected my own hands from the broken glass by putting someone else's hands at risk.**
 
-## Why I'm writing this
+I couldn't get that thought out of my head.
 
-I call myself a responsible AI engineer. If responsible AI only means bias tests and model cards for software that serves people who already have everything, that's not enough.
+![Where our garbage goes every morning](IMG/img06-van.jpg)
 
-I want Indian engineers, students, startups and colleges to build for the people who keep our streets clean. The tools are already cheap: open models, phone cameras, WhatsApp. What's missing is people who care enough to start.
+## 👵 Then I Met the Woman Who Handles Our Garbage
 
-**So I'm asking you:**
+In our area, an elderly woman separates the collected waste by hand.
 
-- Are you already working on waste management, sanitation or worker safety? Tell me. I want to help.
-- Do you know NGOs, municipal teams or waste-picker groups who'd want a tool like this? Connect us.
-- Would you contribute images to an open Indian household-waste dataset, or help build the "Which bin?" bot?
+She sorts through what we throw away.
 
-Drop a comment. If enough of us are interested, I'll start the open-source project and share it here.
+Plastic. Metal. Food waste. Dirty packaging.
 
-And tonight, before you throw something into the dustbin, think for one second about whose hand will touch it next. 🙏
+And sometimes, dangerous things hidden inside ordinary bags.
+
+I decided to meet her.
+
+She allowed me to visit her home.
+
+And what I saw there is something I will never forget.
+
+![The woman behind our clean streets (illustration)](IMG/img07-woman.jpg)
+
+There were wounds on her body.
+
+Her skin had rashes, allergies, and infections.
+
+She was dealing with several health problems.
+
+Yet she continued doing the same work every day.
+
+Not because the work was easy.
+
+Not because it was safe.
+
+But because this work was part of how she earned her living.
+
+![The hands that handle our waste (illustration)](IMG/img08-hands.jpg)
+
+I kept thinking about the mirror I had thrown away.
+
+What if those broken pieces had cut her fingers?
+
+What if the fish bones had pierced her skin?
+
+What if something I threw away without thinking caused another wound?
+
+I looked at her hands.
+
+Then I remembered my own.
+
+I spend my days typing on a keyboard, working with artificial intelligence and building automation systems.
+
+She spends her days separating the things people like me throw away.
+
+![Two hands, two different worlds](IMG/img09-twohands.jpg)
+
+> **My hands help me earn a living through technology. Her hands help her earn a living by handling our waste.**
+
+Both of us work hard.
+
+But the risks we face are completely different.
+
+And somehow, until that moment, I had never seriously thought about hers.
+
+To me, people like her are unsung heroes. They do work that keeps our surroundings clean, yet their own health and safety are too often overlooked.
+
+## 💔 We Call It Garbage. For Someone Else, It's a Daily Risk.
+
+Think about what we throw away.
+
+- A baby's used diaper
+- A broken glass bottle
+- A razor blade
+- Expired medicines
+- Fish bones
+- Rotten food
+- Sanitary waste
+- Plastic packaging
+
+Sometimes, all of these end up mixed together.
+
+We close the dustbin.
+
+We wash our hands.
+
+We move on with our lives.
+
+![The hidden danger inside our dustbins](IMG/img10-danger.jpg)
+
+But somewhere, another person may be opening those bags.
+
+Sorting through them.
+
+Trying to recover plastic, iron, metal, or anything that can be sold.
+
+For some workers, those recyclable materials provide essential income.
+
+So they continue.
+
+Even when the waste smells terrible.
+
+Even when sharp objects are hidden inside.
+
+Even when their skin is already irritated or injured.
+
+And here is the part that hurts me the most.
+
+We are educated. We have degrees. We use smartphones. We understand technology.
+
+Yet many of us still fail to do something as basic as separating our own waste.
+
+We say:
+
+- *"I don't have time."*
+- *"Why do we need three dustbins?"*
+- *"The garbage collector will separate it anyway."*
+
+But think about what that really means.
+
+We save two minutes. Someone else spends much longer sorting through our mess.
+
+We avoid touching something dirty. Someone else must handle it.
+
+We avoid a small inconvenience. Someone else faces the risk.
+
+> **The problem doesn't disappear when the garbage leaves our house. It simply becomes someone else's problem.**
+
+## 🤖 I'm an AI Engineer. And This Made Me Question What We're Building.
+
+I work in artificial intelligence.
+
+Every day, I see how rapidly technology is advancing.
+
+We are building AI agents. Automating workflows. Creating intelligent assistants. Generating code in seconds. Developing increasingly powerful models.
+
+And honestly, it's exciting.
+
+But after meeting that woman, one question kept bothering me.
+
+*"If AI is becoming so intelligent, why are we still allowing people to risk their health just to separate our garbage?"*
+
+We talk about making businesses more productive. Making developers faster. Making customer experiences smarter.
+
+And these are valuable goals.
+
+But what about the people who clean our streets?
+
+The people who clear blocked drains?
+
+The people who sort waste with their hands?
+
+The people whose work is essential, but who rarely appear in our technology discussions?
+
+Where are the AI solutions designed around their daily struggles?
+
+Where are the engineering teams asking them what would make their work safer?
+
+Where are the students building projects with them instead of simply building another chatbot?
+
+I am not saying nobody is working on these problems. There are people and organizations doing meaningful work.
+
+But I believe far more of us in the AI community should be paying attention.
+
+> **Technological progress should not be measured only by how much money it saves companies. It should also be measured by how much suffering it can help prevent.**
+
+## 💡 What If We Used AI to Protect the Hands That Keep Our Cities Clean?
+
+My first thought was ambitious.
+
+What if we could build smart gloves?
+
+Imagine a pair of gloves equipped with sensors and AI that could warn a waste worker before touching a sharp object:
+
+> ⚠️ *"Sharp object detected. Be careful."*
+
+![A prototype smart glove, tested with the people who would wear it](IMG/img11-glove.jpg)
+
+It sounded exciting.
+
+But then reality hit me.
+
+Such gloves could be expensive. They would need reliable sensors, charging, maintenance, and testing in difficult working conditions.
+
+And the people who need protection most might not be able to afford them.
+
+I realized something important.
+
+> **A solution isn't truly useful just because it is technologically impressive. It must also be affordable, practical, and accessible to the people who need it.**
+
+So I started thinking about smaller ideas. Things that students, engineers, startups, and communities could realistically build together.
+
+Not everything needs advanced AI. Sometimes, the best solution is the simplest one.
+
+### 1. 📱 "Which Bin?" An AI Assistant for Every Indian Household
+
+Imagine you're standing in your kitchen holding a broken glass bottle.
+
+You're unsure how to dispose of it.
+
+Instead of guessing, you open WhatsApp or a simple mobile application. You take a photo or ask:
+
+*"Where should I throw this broken glass?"*
+
+The assistant responds in your language:
+
+*"This is sharp waste. Wrap it securely in thick cardboard, label it SHARP, and follow your municipality's designated disposal instructions."*
+
+![Asking "which bin?" before throwing something away](IMG/img12-whichbin.jpg)
+
+The same assistant could help with:
+
+- Food waste and fish bones
+- Plastic wrappers
+- Used diapers
+- Batteries
+- Expired medicines
+- Broken household items
+
+And it could support Telugu, Hindi, Tamil, and other languages.
+
+The goal isn't to create another complicated application. The goal is to make responsible waste disposal as easy as sending a WhatsApp message.
+
+The system should also follow local municipal rules rather than assume every city uses the same bins.
+
+### 2. 🔴 A Simple Warning Before Someone Opens a Dangerous Bag
+
+Sometimes, we don't need artificial intelligence at all.
+
+Imagine a simple warning label. A clearly marked package for sharp waste. Something that tells the person handling it:
+
+*"Danger. Sharp objects inside."*
+
+![A clearly marked package of sharp waste](IMG/img13-warning.jpg)
+
+Even better, imagine an AI assistant that reminds households to package hazardous items safely before disposal.
+
+A small warning at the right moment could prevent an injury. And this is something we could begin doing today.
+
+### 3. 🇮🇳 An Open Dataset of Indian Household Waste
+
+As an AI engineer, this is one area where I believe I could make a practical contribution.
+
+Think about the waste we commonly see in Indian households: coconut shells, temple flowers, multi-layer chips packets, fish bones, milk packets, diapers wrapped in newspaper, broken bangles.
+
+Different regions have different habits, materials, and disposal practices. If we want AI systems that understand Indian household waste, we need representative data from Indian communities.
+
+![Students and engineers building an open waste dataset together](IMG/img14-dataset.jpg)
+
+What if we created an open-source dataset of waste images?
+
+- Students could contribute.
+- Engineers could help label the data.
+- Researchers could improve classification models.
+- Startups could use it to develop practical tools.
+
+With proper consent, privacy protections, and safety precautions, we could create something useful for many people. Instead of every developer starting from zero, we could build one shared foundation for social impact.
+
+### 4. 🏢 AI-Powered Feedback for Apartment Communities
+
+Imagine an apartment community receiving a weekly report. Not to embarrass residents. Not to blame individuals. But to help everyone improve:
+
+- How consistently is waste being separated?
+- What disposal mistakes happen most often?
+- Are sharp objects being packaged safely?
+- What should residents learn this week?
+
+With worker consent and appropriate privacy safeguards, AI could help identify recurring problems. Apartment associations could then educate residents and improve collection practices.
+
+The purpose should be to make the worker's job safer, not add another burden to her day.
+
+### 5. 🏥 A Voice Assistant That Helps Sanitation Workers Access Healthcare
+
+The woman I met was dealing with several health problems. And I kept wondering: what if accessing healthcare information were easier for people doing this work?
+
+Imagine a voice assistant in Telugu or Hindi. A worker could ask:
+
+- *"Where is the nearest government health centre?"*
+- *"Is there a free medical camp nearby?"*
+- *"How can I find information about healthcare assistance?"*
+
+The assistant could guide them toward verified services and human support. It wouldn't diagnose illnesses or replace doctors. It would simply help people find the care and information they need.
+
+Because technology should reduce barriers, not create new ones.
+
+## ❤️ But Here's the Truth: We Don't Need to Wait for AI.
+
+We don't need a sophisticated AI model to start treating sanitation workers better.
+
+We don't need a startup. We don't need funding. We don't even need to write a single line of code.
+
+We can start at home. Tonight.
+
+Before throwing something into your dustbin:
+
+- ✅ Separate wet and dry waste according to your local collection rules.
+- ✅ Package broken glass and other sharp objects securely, label them clearly, and follow local disposal instructions.
+- ✅ Keep diapers and sanitary waste separately wrapped and appropriately marked.
+- ✅ Dispose of medicines, batteries, and other hazardous items through designated collection channels.
+- ✅ Make sure waste collectors have access to protective equipment and safe working conditions.
+- ✅ Offer drinking water when needed.
+- ✅ Treat sanitation workers with dignity and respect.
+
+And perhaps most importantly: **ask the person collecting your waste whether there is something your household could do to make their work safer.**
+
+That one conversation might teach you more than any awareness campaign. It certainly taught me something.
+
+## 🌍 A Thought for Every AI Engineer, Student, and Startup Founder
+
+We often ask:
+
+- *"What's the next big AI opportunity?"*
+- *"Which AI agent should I build?"*
+- *"What problem can I solve using the latest model?"*
+
+These are good questions. But maybe we should also ask:
+
+> **"Whose problem have we never bothered to understand?"**
+
+Somewhere in our cities, people are doing difficult, dangerous, and essential work.
+
+They may never use ChatGPT. They may never attend an AI conference. They may never read a research paper. They may never become paying customers for our software.
+
+But that doesn't mean they deserve technology any less than the rest of us.
+
+I believe responsible AI should go beyond model accuracy, bias testing, and technical benchmarks. Those things matter. But responsibility also means asking who benefits from what we build, and who gets left behind.
+
+As an AI engineer, I don't want to measure my work only by the complexity of the systems I create. I also want to ask whether my skills can make someone's life a little safer.
+
+Even if the solution is small. Even if it never becomes a business. Even if nobody calls it innovative.
+
+If it prevents one person from getting injured, that matters.
+
+## 🙏 I'm Not Writing This Because I Have the Solution.
+
+I'm writing this because I realized I was part of the problem.
+
+I was the person who threw broken glass into an ordinary dustbin.
+
+I was the person who mixed fish bones with other waste.
+
+I was the person who assumed that once the garbage left my house, my responsibility ended.
+
+And I don't want to continue being that person.
+
+I also don't want this to become another emotional story that people read, appreciate, and forget. I want this conversation to lead to something real.
+
+So I'm asking the developer community, especially engineers, students, researchers, and startups in India:
+
+**1. Are you already working on waste management, sanitation, or worker safety?**
+I would genuinely love to learn about your work and explore how I could contribute.
+
+**2. Do you know any NGOs, municipal teams, or waste-picker organizations working directly with sanitation workers?**
+Please help me connect with them. I believe we should understand workers' actual needs before building solutions.
+
+**3. Would you be interested in contributing to an open-source project?**
+We could start small: a multilingual "Which Bin?" assistant, an Indian household-waste image dataset, or a simple tool that helps communities dispose of waste more safely.
+
+I don't have a finished product. I don't have all the answers. But I have the willingness to start.
+
+And maybe that's enough for the first step.
+
+## 💔 One Last Thing Before You Scroll Away...
+
+Tonight, when you finish dinner, you'll probably throw something into a dustbin.
+
+Maybe a banana peel. Maybe a food wrapper. Maybe a broken glass bottle.
+
+You'll close the lid. And you'll forget about it.
+
+Just like I did.
+
+But somewhere, someone may have to open that bag. Someone may have to put their hands into the waste you didn't want to touch.
+
+And that person might be a mother. A grandmother. Someone working through pain because their family depends on their income.
+
+![A future where nobody is forgotten](IMG/img15-hope.jpg)
+
+So before you throw something away, pause for just one second. Ask yourself:
+
+> **"If someone I loved had to open this bag with their hands, would I still throw it away like this?"**
+
+If the answer is no, please don't make someone else's loved one do it either.
+
+Because the garbage may leave our homes, but our responsibility shouldn't leave with it. 🙏
+
+---
+
+If this story made you pause, please share it. Not for likes. Not for followers. But because one person reading it might start separating their waste properly. One apartment community might change its habits. One engineer might decide to build something useful.
+
+And perhaps, somewhere, one sanitation worker might be spared an injury.
+
+That would make sharing this story worth it.

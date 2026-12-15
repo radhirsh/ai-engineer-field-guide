@@ -13,7 +13,7 @@ for _line in (ROOT / ".env").read_text(encoding="utf-8").splitlines():
         os.environ.setdefault(_k.strip(), _v.strip())
 STATE = ROOT / "var" / "devto_waste.json"
 RAW = "https://raw.githubusercontent.com/radhirsh/ai-engineer-field-guide/main/waste/"
-TITLE = "I Threw a Broken Mirror in the Dustbin Without Thinking. Then I Met the Woman Who Picks It Up."
+TITLE = "I Threw a Broken Mirror Into the Dustbin. I Never Thought About Whose Hands Would Touch It Next. 💔"
 TAGS = ["ai", "india", "socialgood", "discuss"]
 
 
@@ -32,11 +32,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--publish", action="store_true", help="publish publicly (default: draft)")
     args = ap.parse_args()
-    body = (ROOT / "waste" / "post.md").read_text(encoding="utf-8").replace("](IMG/", "](" + RAW + "images/")
-    body = body.split("\n", 1)[1].lstrip()   # the cover image is the article's main_image, not repeated in the body
+    import re
+    md = (ROOT / "waste" / "post.md").read_text(encoding="utf-8")
+    # skip image lines whose file is not in the repo yet (images are added as they are generated)
+    md = "\n".join(l for l in md.splitlines()
+                    if not (m := re.match(r"!\[[^\]]*\]\(IMG/([^)]+)\)", l)) or (ROOT / "waste" / "images" / m.group(1)).exists())
+    md = re.sub(r"\n{3,}", "\n\n", md)
+    body = md.replace("](IMG/", "](" + RAW + "images/")
+    body = body.split("\n", 1)[1].lstrip()
+    video = ROOT / "var" / "waste_video.txt"   # YouTube URL, written after upload
+    if video.exists() and video.read_text().strip():
+        url = video.read_text().strip()
+        body = body.replace("{VIDEO}", f"[Watch the story on YouTube]({url})\n\n{{% embed {url} %}}")
+    else:
+        body = "\n".join(l for l in body.splitlines() if "{VIDEO}" not in l)
     article = {"title": TITLE, "body_markdown": body,
-               "tags": TAGS, "main_image": RAW + "images/cover.png",
-               "description": "One weekend we threw fish bones and a broken mirror into the same dustbin. Then I met the woman who sorts it by hand. Why AI should help the people who clean up after us, and six cheap ideas to start."}
+               "tags": TAGS, "main_image": RAW + "images/img01-cover.jpg",
+               "description": "A broken mirror, a plate of fish bones and an elderly woman with wounded hands. One uncomfortable question about technology, responsibility and the people who clean up after us."}
     if args.publish:
         article["published"] = True
     # Without --publish the field is left out: a new article starts as a draft, and an
