@@ -17,20 +17,21 @@ from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
-WORK = OUT / "work2"
+WORK = OUT / "work4"
 WORK.mkdir(parents=True, exist_ok=True)
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
-VOICE, RATE = "en-IN-PrabhatNeural", "-4%"
-PAD, FPS = 0.9, 30
+VOICE, RATE = "en-IN-PrabhatNeural", "+10%"
+PAD, FPS = 0.6, 30
 
 # (image name or ("card", title, [lines]), narration)
 SLIDES = [
     ("w01-cover", "A broken mirror. A plate of fish bones. An elderly woman with wounded hands. And one uncomfortable question that changed how I look at technology, and at the people who clean up after us."),
     ("w02-lunch", "Last weekend, my brother-in-law and I enjoyed a delicious fish curry and fish fry. Good food, family conversations, a movie. After the meal, we scraped the fish bones into the dustbin. Just like we always do."),
-    ("w03-beard", "The next morning, my brother-in-law was trimming his beard, when the mirror slipped and broke."),
+    (("card", "The next morning", ["My brother-in-law was trimming his beard…", "…and the mirror slipped and broke."]),
+     "The next morning, my brother-in-law was trimming his beard, when the mirror slipped and broke."),
     ("w04-careless", "I collected the broken pieces, put them in a carry bag, and threw it into the same dustbin. Then banana peels. Leftover food. Things we didn't want to touch. I didn't think twice."),
     ("w06-van", "Every morning, around seven, a garbage vehicle arrives. Someone takes our waste away. Our house becomes clean, and our responsibility feels complete. At least, that's what I believed."),
-    ("w05-office", "A few days later, at the office, a thought hit me. What happened to that broken mirror? Who opens that bag? What if someone puts their hand inside, without knowing there is broken glass?"),
+    ("w05-office2", "A few days later, at the office, a thought hit me. What happened to that broken mirror? Who opens that bag? What if someone puts their hand inside, without knowing there is broken glass?"),
     (("card", "The uncomfortable truth", ["I protected my own hands from the broken glass…", "…by putting someone else's hands at risk."]),
      "And I realized something uncomfortable. I had protected my own hands from the broken glass, by putting someone else's hands at risk."),
     ("w07-woman", "In our area, an elderly woman separates the collected waste by hand. I went to meet her, and she let me visit her home. There were wounds on her body. Rashes, allergies, infections. And still, she does this work, every single day."),
@@ -43,7 +44,7 @@ SLIDES = [
     ("w12-whichbin", "Idea one. A Which Bin assistant, on WhatsApp. Take a photo, or ask in Telugu, Hindi or Tamil, and it tells you how to dispose of it safely, following your city's rules."),
     ("w13-warning", "Idea two. A simple warning label. Danger, sharp objects inside. A small warning at the right moment could prevent an injury."),
     ("w14-dataset", "Idea three. An open dataset of Indian household waste. Coconut shells, temple flowers, chips packets, milk packets. Built with consent, so anyone can build tools for social impact."),
-    (("card", "More ideas", ["Feedback for apartment communities", "A voice assistant that helps sanitation workers", "find healthcare, in their own language"]),
+    ("w16-community",
      "And more. Gentle feedback for apartment communities. And a voice assistant that helps sanitation workers find healthcare, in their own language."),
     (("card", "Start tonight. No AI needed.", ["Separate wet and dry waste", "Wrap and label sharp objects", "Wrap diapers separately", "Offer water. Show respect."]),
      "But we don't need to wait for AI. Separate wet and dry waste. Wrap and label sharp objects. Wrap diapers separately. Offer water. And treat sanitation workers with dignity and respect."),
@@ -53,7 +54,7 @@ SLIDES = [
 ]
 
 BG_CSS = """*{margin:0;padding:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#0f172a}
-.ph{width:1920px;height:1080px;background-size:cover;background-position:center}
+.blur{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(36px) brightness(.45)}.pic{position:absolute;left:50%;top:40px;height:820px;transform:translateX(-50%);border-radius:14px;box-shadow:0 14px 50px #000a}
 .cardwrap{width:1920px;height:1080px;display:flex;align-items:center;justify-content:center;padding-bottom:200px;
           background:radial-gradient(circle at 30% 20%,#1e293b,#0b1120)}
 .card{width:1500px;padding:60px 90px;border-left:12px solid #f59e0b;font-family:'Segoe UI',sans-serif}
@@ -92,8 +93,8 @@ def main():
                 bg = f'<div class="cardwrap"><div class="card"><h1>{vis[1]}</h1><ul>{"".join(f"<li>{l}</li>" for l in vis[2])}</ul></div></div>'
                 tag = ""
             else:
-                bg = f'<div class="ph" style="background-image:url({uri(vis)})"></div>'
-                tag = '<div class="tag">AI-generated illustration · inspired by a real experience</div>'
+                bg = f'<div class="blur" style="background-image:url({uri(vis)})"></div><img class="pic" src="{uri(vis)}">'
+                tag = '<div class="tag">AI-generated illustration · inspired by a real experience · not the actual people</div>'
             pg.set_content(page(BG_CSS, bg)); pg.wait_for_timeout(200)
             pg.screenshot(path=str(WORK / f"b{i:02d}.png"))
             pg.set_content(page(SUB_CSS, f'<div class="band"></div><div class="sub">{text}</div>{tag}'

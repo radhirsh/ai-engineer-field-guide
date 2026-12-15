@@ -62,7 +62,7 @@ And suddenly, for no particular reason, a thought crossed my mind.
 
 *"What happened to that broken mirror I threw away?"*
 
-![The moment the question hit me at work](IMG/w05-office.jpg)
+![The moment the question hit me at work](IMG/w05-office2.jpg)
 
 I stopped for a moment.
 
