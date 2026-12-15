@@ -192,7 +192,7 @@ I learn in public and in rooms full of people smarter than me.
 
 ![Certifications, workshops and community](IMG/learning2.png)
 
-**Certifications:** Azure AI Apps and Agents Developer Associate (Microsoft) · LangChain & Vector Databases in Production (Intel) · Multi-Agent AI Systems (CrewAI) · ChatGPT for Business (OpenAI) · Build Chat Applications with OpenAI and LangChain (365 DataScience) · RAG for Production with LangChain & LlamaIndex (Intel / Activeloop) · Data Software Engineering (IBM).
+**Certifications:** Azure AI Apps and Agents Developer Associate (Microsoft) · Claude Network Partner (Anthropic) · LangChain & Vector Databases in Production (Intel) · Multi-Agent AI Systems (CrewAI) · ChatGPT for Business (OpenAI) · Build Chat Applications with OpenAI and LangChain (365 DataScience) · RAG for Production with LangChain & LlamaIndex (Intel / Activeloop) · Data Software Engineering (IBM).
 
 **Events:** Microsoft Global Fabric Day 2026 (AI Foundry, observability) · Grafana & Friends Hyderabad 2026 (OpenTelemetry and agent accountability) · NVIDIA Nemotron 3 Super workshop at IIIT Hyderabad (MoE, vLLM, TensorRT-LLM) · DevDay IIITH (multi-agent systems with LangGraph and MCP) · Google Cloud AI community sessions · the Agentic Premier League Challenge, where I built an Election Intelligence Dashboard on Gemini / Vertex AI.
 
