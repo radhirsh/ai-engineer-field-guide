@@ -190,7 +190,7 @@ I also built a **Regression AI Command Center** (Django, React, CrewAI) that kee
 
 I learn in public and in rooms full of people smarter than me.
 
-![Certifications, workshops and community](IMG/learning2.png)
+![Certifications, workshops and community](IMG/learning3.png)
 
 **Certifications:** Azure AI Apps and Agents Developer Associate (Microsoft) · Claude Network Partner (Anthropic) · LangChain & Vector Databases in Production (Intel) · Multi-Agent AI Systems (CrewAI) · ChatGPT for Business (OpenAI) · Build Chat Applications with OpenAI and LangChain (365 DataScience) · RAG for Production with LangChain & LlamaIndex (Intel / Activeloop) · Data Software Engineering (IBM).
 
